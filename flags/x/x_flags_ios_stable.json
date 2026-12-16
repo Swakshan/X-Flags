@@ -1,6 +1,6 @@
 {
     "default": {
-        "feature_set_token": "68f135980772fd4436d02ea6eaeeaba2c6d56ab1",
+        "feature_set_token": "72e8ee2159e977e4869084e1dcd9a428ca586e98",
         "config": {
             "2fa_temporary_password_enabled": {
                 "value": false
@@ -418,12 +418,6 @@
             "av_chat_ios_callkit_start_call_timeout_seconds": {
                 "value": 3.0
             },
-            "av_chat_ios_contacts_add_for_messaging_enabled": {
-                "value": true
-            },
-            "av_chat_ios_contacts_email_handle_for_everyone_enabled": {
-                "value": true
-            },
             "av_chat_ios_contacts_grok_bots_enabled": {
                 "value": false
             },
@@ -433,14 +427,8 @@
             "av_chat_ios_contacts_opt_in_prompt_max_declines": {
                 "value": 3.0
             },
-            "av_chat_ios_contacts_provider_enabled": {
+            "av_chat_ios_contacts_settings_row_enabled": {
                 "value": false
-            },
-            "av_chat_ios_contacts_x_number_card_enabled": {
-                "value": true
-            },
-            "av_chat_ios_contacts_x_number_handle_enabled": {
-                "value": true
             },
             "av_chat_ios_end_call_background_task_enabled": {
                 "value": true
@@ -692,6 +680,9 @@
                 "value": 1000.0
             },
             "broadcast_notification_bell_enabled": {
+                "value": false
+            },
+            "broadcast_notification_live_follow_enabled": {
                 "value": false
             },
             "broadcast_notification_prompt_enabled": {
@@ -1578,6 +1569,9 @@
             "complat_app_transaction_on_cart_enabled": {
                 "value": true
             },
+            "complat_app_transaction_on_purchase_enabled": {
+                "value": false
+            },
             "complat_bf_deeplink_routes_enabled": {
                 "value": false
             },
@@ -1623,6 +1617,9 @@
             "complat_ios_x_grant_claim_enabled": {
                 "value": false
             },
+            "complat_keep_fresh_claims_on_account_switch_enabled": {
+                "value": false
+            },
             "complat_load_deadline_fixes_enabled": {
                 "value": true
             },
@@ -1642,6 +1639,9 @@
                 "value": true
             },
             "complat_paywall_cold_load_present_enabled": {
+                "value": false
+            },
+            "complat_paywall_present_page_session_id_enabled": {
                 "value": false
             },
             "complat_plan_name_plus": {
@@ -2039,9 +2039,6 @@
             "dsa_report_illegal_content_url": {
                 "value": ""
             },
-            "dummy_test1": {
-                "value": ""
-            },
             "ecd_dispute_form_link_enabled": {
                 "value": true
             },
@@ -2133,9 +2130,6 @@
                 "value": 3.0
             },
             "explore_relaunch_replies_sheet_mute_only_while_muted_enabled": {
-                "value": false
-            },
-            "explore_relaunch_video_engagement_overlay_enabled": {
                 "value": false
             },
             "explore_spotlight_ad_toggle_mute_enabled": {
@@ -2234,6 +2228,9 @@
             "grok_bot_black_friday_offer_enabled": {
                 "value": false
             },
+            "grok_bot_buy_shopping_ad_enabled": {
+                "value": false
+            },
             "grok_bot_card_image_cache_bounds_enabled": {
                 "value": false
             },
@@ -2241,7 +2238,7 @@
                 "value": false
             },
             "grok_bot_cta_copy": {
-                "value": "{\"localizations\":{\"ar\":{\"cartSubscribeAndCheckout\":\"\u0627\u0634\u062a\u0631\u0643 \u0648\u0623\u0643\u0645\u0644 \u0627\u0644\u0634\u0631\u0627\u0621\",\"blackFridayOffer\":\"\u0627\u062d\u0635\u0644 \u0639\u0644\u0649 \u0639\u0631\u0636 \u0627\u0644\u0627\u062b\u0646\u064a\u0646 \u0627\u0644\u0625\u0644\u0643\u062a\u0631\u0648\u0646\u064a\",\"subscribeAndBuy\":\"\u0627\u0634\u062a\u0631\u0643 \u0648\u0627\u0634\u062a\u0631\u0650\",\"subscribeAndBuyAccessibilityFormat\":\"\u0627\u0634\u062a\u0631\u0643 \u0648\u0627\u0634\u062a\u0631\u0650 \u0645\u0646 %@\"},\"bg\":{\"cartSubscribeAndCheckout\":\"\u0410\u0431\u043e\u043d\u0438\u0440\u0430\u0439 \u0441\u0435 \u0438 \u043f\u043b\u0430\u0442\u0438\",\"blackFridayOffer\":\"\u0412\u0437\u0435\u043c\u0438 Cyber Monday \u043e\u0444\u0435\u0440\u0442\u0430\u0442\u0430\",\"subscribeAndBuy\":\"\u0410\u0431\u043e\u043d\u0438\u0440\u0430\u0439 \u0441\u0435 \u0438 \u043a\u0443\u043f\u0438\",\"subscribeAndBuyAccessibilityFormat\":\"\u0410\u0431\u043e\u043d\u0438\u0440\u0430\u0439 \u0441\u0435 \u0438 \u043a\u0443\u043f\u0438 \u043e\u0442 %@\"},\"bn\":{\"cartSubscribeAndCheckout\":\"\u09b8\u09be\u09ac\u09b8\u09cd\u0995\u09cd\u09b0\u09be\u0987\u09ac \u0995\u09b0\u09c7 \u099a\u09c7\u0995\u0986\u0989\u099f \u0995\u09b0\u09c1\u09a8\",\"blackFridayOffer\":\"\u09b8\u09be\u0987\u09ac\u09be\u09b0 \u09ae\u09be\u09a8\u09a1\u09c7 \u0985\u09ab\u09be\u09b0 \u0997\u09cd\u09b0\u09b9\u09a3 \u0995\u09b0\u09c1\u09a8\",\"subscribeAndBuy\":\"\u09b8\u09be\u09ac\u09b8\u09cd\u0995\u09cd\u09b0\u09be\u0987\u09ac \u0995\u09b0\u09c7 \u0995\u09bf\u09a8\u09c1\u09a8\",\"subscribeAndBuyAccessibilityFormat\":\"\u09b8\u09be\u09ac\u09b8\u09cd\u0995\u09cd\u09b0\u09be\u0987\u09ac \u0995\u09b0\u09c7 %@ \u09a5\u09c7\u0995\u09c7 \u0995\u09bf\u09a8\u09c1\u09a8\"},\"ca\":{\"cartSubscribeAndCheckout\":\"Subscriu-te i paga\",\"blackFridayOffer\":\"Obt\u00e9n l'oferta del Cyber Monday\",\"subscribeAndBuy\":\"Subscriu-te i compra\",\"subscribeAndBuyAccessibilityFormat\":\"Subscriu-te i compra a %@\"},\"cs\":{\"cartSubscribeAndCheckout\":\"P\u0159edplatit a objednat\",\"blackFridayOffer\":\"Vyu\u017e\u00edt nab\u00eddku Cyber Monday\",\"subscribeAndBuy\":\"P\u0159edplatit a koupit\",\"subscribeAndBuyAccessibilityFormat\":\"P\u0159edplatit a koupit od %@\"},\"da\":{\"cartSubscribeAndCheckout\":\"Abonner og g\u00e5 til kassen\",\"blackFridayOffer\":\"F\u00e5 Cyber Monday-tilbuddet\",\"subscribeAndBuy\":\"Abonner og k\u00f8b\",\"subscribeAndBuyAccessibilityFormat\":\"Abonner og k\u00f8b hos %@\"},\"de\":{\"cartSubscribeAndCheckout\":\"Abonnieren und zur Kasse\",\"blackFridayOffer\":\"Cyber-Monday-Angebot sichern\",\"subscribeAndBuy\":\"Abonnieren und kaufen\",\"subscribeAndBuyAccessibilityFormat\":\"Abonnieren und bei %@ kaufen\"},\"el\":{\"cartSubscribeAndCheckout\":\"\u0395\u03b3\u03b3\u03c1\u03b1\u03c6\u03ae \u03ba\u03b1\u03b9 \u03bf\u03bb\u03bf\u03ba\u03bb\u03ae\u03c1\u03c9\u03c3\u03b7 \u03b1\u03b3\u03bf\u03c1\u03ac\u03c2\",\"blackFridayOffer\":\"\u0391\u03c0\u03cc\u03ba\u03c4\u03b7\u03c3\u03b7 \u03c0\u03c1\u03bf\u03c3\u03c6\u03bf\u03c1\u03ac\u03c2 Cyber Monday\",\"subscribeAndBuy\":\"\u0395\u03b3\u03b3\u03c1\u03b1\u03c6\u03ae \u03ba\u03b1\u03b9 \u03b1\u03b3\u03bf\u03c1\u03ac\",\"subscribeAndBuyAccessibilityFormat\":\"\u0395\u03b3\u03b3\u03c1\u03b1\u03c6\u03ae \u03ba\u03b1\u03b9 \u03b1\u03b3\u03bf\u03c1\u03ac \u03b1\u03c0\u03cc %@\"},\"es\":{\"cartSubscribeAndCheckout\":\"Suscribirse y pagar\",\"blackFridayOffer\":\"Obtener oferta de Cyber Monday\",\"subscribeAndBuy\":\"Suscribirse y comprar\",\"subscribeAndBuyAccessibilityFormat\":\"Suscribirse y comprar en %@\"},\"fa\":{\"cartSubscribeAndCheckout\":\"\u0627\u0634\u062a\u0631\u0627\u06a9 \u0648 \u067e\u0631\u062f\u0627\u062e\u062a\",\"blackFridayOffer\":\"\u062f\u0631\u06cc\u0627\u0641\u062a \u067e\u06cc\u0634\u0646\u0647\u0627\u062f \u0633\u0627\u06cc\u0628\u0631 \u0645\u0627\u0646\u062f\u06cc\",\"subscribeAndBuy\":\"\u0627\u0634\u062a\u0631\u0627\u06a9 \u0648 \u062e\u0631\u06cc\u062f\",\"subscribeAndBuyAccessibilityFormat\":\"\u0627\u0634\u062a\u0631\u0627\u06a9 \u0648 \u062e\u0631\u06cc\u062f \u0627\u0632 %@\"},\"fi\":{\"cartSubscribeAndCheckout\":\"Tilaa ja siirry kassalle\",\"blackFridayOffer\":\"Lunasta Cyber Monday -tarjous\",\"subscribeAndBuy\":\"Tilaa ja osta\",\"subscribeAndBuyAccessibilityFormat\":\"Tilaa ja osta myyj\u00e4lt\u00e4 %@\"},\"fil\":{\"cartSubscribeAndCheckout\":\"Mag-subscribe & mag-checkout\",\"blackFridayOffer\":\"Kunin ang Cyber Monday Offer\",\"subscribeAndBuy\":\"Mag-subscribe & bumili\",\"subscribeAndBuyAccessibilityFormat\":\"Mag-subscribe at bumili mula sa %@\"},\"fr\":{\"cartSubscribeAndCheckout\":\"S'abonner et commander\",\"blackFridayOffer\":\"Profiter de l'offre Cyber Monday\",\"subscribeAndBuy\":\"S'abonner et acheter\",\"subscribeAndBuyAccessibilityFormat\":\"S'abonner et acheter chez %@\"},\"gu\":{\"cartSubscribeAndCheckout\":\"\u0ab8\u0aac\u0acd\u0ab8\u0acd\u0a95\u0acd\u0ab0\u0abe\u0a87\u0aac \u0a95\u0ab0\u0ac0\u0aa8\u0ac7 \u0a9a\u0ac7\u0a95\u0a86\u0a89\u0a9f \u0a95\u0ab0\u0acb\",\"blackFridayOffer\":\"\u0ab8\u0abe\u0aaf\u0aac\u0ab0 \u0aae\u0a82\u0aa1\u0ac7 \u0a91\u0aab\u0ab0 \u0aae\u0ac7\u0ab3\u0ab5\u0acb\",\"subscribeAndBuy\":\"\u0ab8\u0aac\u0acd\u0ab8\u0acd\u0a95\u0acd\u0ab0\u0abe\u0a87\u0aac \u0a95\u0ab0\u0ac0\u0aa8\u0ac7 \u0a96\u0ab0\u0ac0\u0aa6\u0acb\",\"subscribeAndBuyAccessibilityFormat\":\"\u0ab8\u0aac\u0acd\u0ab8\u0acd\u0a95\u0acd\u0ab0\u0abe\u0a87\u0aac \u0a95\u0ab0\u0ac0\u0aa8\u0ac7 %@ \u0aaa\u0ab0\u0aa5\u0ac0 \u0a96\u0ab0\u0ac0\u0aa6\u0acb\"},\"he\":{\"cartSubscribeAndCheckout\":\"\u05d4\u05e8\u05e9\u05de\u05d4 \u05d5\u05de\u05e2\u05d1\u05e8 \u05dc\u05e7\u05d5\u05e4\u05d4\",\"blackFridayOffer\":\"\u05de\u05d9\u05de\u05d5\u05e9 \u05de\u05d1\u05e6\u05e2 \u05e1\u05d9\u05d9\u05d1\u05e8 \u05de\u05d0\u05e0\u05d3\u05d9\u05d9\",\"subscribeAndBuy\":\"\u05d4\u05e8\u05e9\u05de\u05d4 \u05d5\u05e8\u05db\u05d9\u05e9\u05d4\",\"subscribeAndBuyAccessibilityFormat\":\"\u05d4\u05e8\u05e9\u05de\u05d4 \u05d5\u05e8\u05db\u05d9\u05e9\u05d4 \u05de\u05be%@\"},\"hi\":{\"cartSubscribeAndCheckout\":\"\u0938\u092c\u0938\u094d\u0915\u094d\u0930\u093e\u0907\u092c \u0915\u0930\u0915\u0947 \u091a\u0947\u0915\u0906\u0909\u091f \u0915\u0930\u0947\u0902\",\"blackFridayOffer\":\"\u0938\u093e\u0907\u092c\u0930 \u092e\u0902\u0921\u0947 \u0911\u092b\u093c\u0930 \u0915\u094d\u0932\u0947\u092e \u0915\u0930\u0947\u0902\",\"subscribeAndBuy\":\"\u0938\u092c\u0938\u094d\u0915\u094d\u0930\u093e\u0907\u092c \u0915\u0930\u0915\u0947 \u0916\u0930\u0940\u0926\u0947\u0902\",\"subscribeAndBuyAccessibilityFormat\":\"\u0938\u092c\u0938\u094d\u0915\u094d\u0930\u093e\u0907\u092c \u0915\u0930\u0915\u0947 %@ \u0938\u0947 \u0916\u0930\u0940\u0926\u0947\u0902\"},\"hr\":{\"cartSubscribeAndCheckout\":\"Pretplati se i naru\u010di\",\"blackFridayOffer\":\"Iskoristi Cyber Monday ponudu\",\"subscribeAndBuy\":\"Pretplati se i kupi\",\"subscribeAndBuyAccessibilityFormat\":\"Pretplati se i kupi od %@\"},\"hu\":{\"cartSubscribeAndCheckout\":\"El\u0151fizet\u00e9s \u00e9s megrendel\u00e9s\",\"blackFridayOffer\":\"Cyber Monday-aj\u00e1nlat ig\u00e9nyl\u00e9se\",\"subscribeAndBuy\":\"El\u0151fizet\u00e9s \u00e9s v\u00e1s\u00e1rl\u00e1s\",\"subscribeAndBuyAccessibilityFormat\":\"El\u0151fizet\u00e9s \u00e9s v\u00e1s\u00e1rl\u00e1s az elad\u00f3t\u00f3l: %@\"},\"id\":{\"cartSubscribeAndCheckout\":\"Berlangganan dan bayar\",\"blackFridayOffer\":\"Klaim promo Cyber Monday\",\"subscribeAndBuy\":\"Berlangganan dan beli\",\"subscribeAndBuyAccessibilityFormat\":\"Berlangganan dan beli dari %@\"},\"it\":{\"cartSubscribeAndCheckout\":\"Abbonati e ordina\",\"blackFridayOffer\":\"Riscatta l'offerta Cyber Monday\",\"subscribeAndBuy\":\"Abbonati e acquista\",\"subscribeAndBuyAccessibilityFormat\":\"Abbonati e acquista da %@\"},\"ja\":{\"cartSubscribeAndCheckout\":\"\u30b5\u30d6\u30b9\u30af\u30e9\u30a4\u30d6\u3057\u3066\u6ce8\u6587\u624b\u7d9a\u304d\u3078\",\"blackFridayOffer\":\"\u30b5\u30a4\u30d0\u30fc\u30de\u30f3\u30c7\u30fc\u30aa\u30d5\u30a1\u30fc\u3092\u53d7\u3051\u53d6\u308b\",\"subscribeAndBuy\":\"\u30b5\u30d6\u30b9\u30af\u30e9\u30a4\u30d6\u3057\u3066\u8cfc\u5165\",\"subscribeAndBuyAccessibilityFormat\":\"\u30b5\u30d6\u30b9\u30af\u30e9\u30a4\u30d6\u3057\u3066%@\u3067\u8cfc\u5165\"},\"kn\":{\"cartSubscribeAndCheckout\":\"\u0c9a\u0c82\u0ca6\u0cbe\u0ca6\u0cbe\u0cb0\u0cb0\u0cbe\u0c97\u0cbf \u0c9a\u0cc6\u0c95\u0ccd\u200c\u0c94\u0c9f\u0ccd \u0cae\u0cbe\u0ca1\u0cbf\",\"blackFridayOffer\":\"\u0cb8\u0cc8\u0cac\u0cb0\u0ccd \u0cae\u0c82\u0ca1\u0cc7 \u0c86\u0cab\u0cb0\u0ccd \u0caa\u0ca1\u0cc6\u0caf\u0cbf\u0cb0\u0cbf\",\"subscribeAndBuy\":\"\u0c9a\u0c82\u0ca6\u0cbe\u0ca6\u0cbe\u0cb0\u0cb0\u0cbe\u0c97\u0cbf \u0c96\u0cb0\u0cc0\u0ca6\u0cbf\u0cb8\u0cbf\",\"subscribeAndBuyAccessibilityFormat\":\"\u0c9a\u0c82\u0ca6\u0cbe\u0ca6\u0cbe\u0cb0\u0cb0\u0cbe\u0c97\u0cbf %@ \u0ca8\u0cbf\u0c82\u0ca6 \u0c96\u0cb0\u0cc0\u0ca6\u0cbf\u0cb8\u0cbf\"},\"ko\":{\"cartSubscribeAndCheckout\":\"\uad6c\ub3c5\ud558\uace0 \uc8fc\ubb38\ud558\uae30\",\"blackFridayOffer\":\"\uc0ac\uc774\ubc84 \uba3c\ub370\uc774 \ud61c\ud0dd \ubc1b\uae30\",\"subscribeAndBuy\":\"\uad6c\ub3c5\ud558\uace0 \uad6c\ub9e4\ud558\uae30\",\"subscribeAndBuyAccessibilityFormat\":\"\uad6c\ub3c5\ud558\uace0 %@\uc5d0\uc11c \uad6c\ub9e4\ud558\uae30\"},\"mr\":{\"cartSubscribeAndCheckout\":\"\u0938\u0926\u0938\u094d\u092f\u0924\u093e \u0918\u0947\u090a\u0928 \u091a\u0947\u0915\u0906\u0909\u091f \u0915\u0930\u093e\",\"blackFridayOffer\":\"\u0938\u093e\u092f\u092c\u0930 \u092e\u0902\u0921\u0947 \u0911\u092b\u0930 \u092e\u093f\u0933\u0935\u093e\",\"subscribeAndBuy\":\"\u0938\u0926\u0938\u094d\u092f\u0924\u093e \u0918\u0947\u090a\u0928 \u0916\u0930\u0947\u0926\u0940 \u0915\u0930\u093e\",\"subscribeAndBuyAccessibilityFormat\":\"\u0938\u0926\u0938\u094d\u092f\u0924\u093e \u0918\u0947\u090a\u0928 %@ \u0915\u0921\u0942\u0928 \u0916\u0930\u0947\u0926\u0940 \u0915\u0930\u093e\"},\"ms\":{\"cartSubscribeAndCheckout\":\"Langgan dan bayar\",\"blackFridayOffer\":\"Dapatkan tawaran Cyber Monday\",\"subscribeAndBuy\":\"Langgan dan beli\",\"subscribeAndBuyAccessibilityFormat\":\"Langgan dan beli dari %@\"},\"nb\":{\"cartSubscribeAndCheckout\":\"Abonner og g\u00e5 til kassen\",\"blackFridayOffer\":\"F\u00e5 Cyber Monday-tilbudet\",\"subscribeAndBuy\":\"Abonner og kj\u00f8p\",\"subscribeAndBuyAccessibilityFormat\":\"Abonner og kj\u00f8p fra %@\"},\"nl\":{\"cartSubscribeAndCheckout\":\"Abonneren en afrekenen\",\"blackFridayOffer\":\"Cyber Monday-aanbieding claimen\",\"subscribeAndBuy\":\"Abonneren en kopen\",\"subscribeAndBuyAccessibilityFormat\":\"Abonneren en kopen bij %@\"},\"pl\":{\"cartSubscribeAndCheckout\":\"Subskrybuj i przejd\u017a do kasy\",\"blackFridayOffer\":\"Odbierz ofert\u0119 Cyber Monday\",\"subscribeAndBuy\":\"Subskrybuj i kup\",\"subscribeAndBuyAccessibilityFormat\":\"Subskrybuj i kup od %@\"},\"pt\":{\"cartSubscribeAndCheckout\":\"Assinar e finalizar compra\",\"blackFridayOffer\":\"Resgatar oferta da Cyber Monday\",\"subscribeAndBuy\":\"Assinar e comprar\",\"subscribeAndBuyAccessibilityFormat\":\"Assinar e comprar em %@\"},\"ro\":{\"cartSubscribeAndCheckout\":\"Aboneaz\u0103-te \u0219i pl\u0103te\u0219te\",\"blackFridayOffer\":\"Ob\u021bine oferta Cyber Monday\",\"subscribeAndBuy\":\"Aboneaz\u0103-te \u0219i cump\u0103r\u0103\",\"subscribeAndBuyAccessibilityFormat\":\"Aboneaz\u0103-te \u0219i cump\u0103r\u0103 de la %@\"},\"ru\":{\"cartSubscribeAndCheckout\":\"\u041f\u043e\u0434\u043f\u0438\u0441\u0430\u0442\u044c\u0441\u044f \u0438 \u043e\u0444\u043e\u0440\u043c\u0438\u0442\u044c \u0437\u0430\u043a\u0430\u0437\",\"blackFridayOffer\":\"\u041f\u043e\u043b\u0443\u0447\u0438\u0442\u044c \u043f\u0440\u0435\u0434\u043b\u043e\u0436\u0435\u043d\u0438\u0435 Cyber Monday\",\"subscribeAndBuy\":\"\u041f\u043e\u0434\u043f\u0438\u0441\u0430\u0442\u044c\u0441\u044f \u0438 \u043a\u0443\u043f\u0438\u0442\u044c\",\"subscribeAndBuyAccessibilityFormat\":\"\u041f\u043e\u0434\u043f\u0438\u0441\u0430\u0442\u044c\u0441\u044f \u0438 \u043a\u0443\u043f\u0438\u0442\u044c \u0443 %@\"},\"sk\":{\"cartSubscribeAndCheckout\":\"Predplati\u0165 a objedna\u0165\",\"blackFridayOffer\":\"Vyu\u017ei\u0165 ponuku Cyber Monday\",\"subscribeAndBuy\":\"Predplati\u0165 a k\u00fapi\u0165\",\"subscribeAndBuyAccessibilityFormat\":\"Predplati\u0165 a k\u00fapi\u0165 od predajcu %@\"},\"sr\":{\"cartSubscribeAndCheckout\":\"\u041f\u0440\u0435\u0442\u043f\u043b\u0430\u0442\u0438 \u0441\u0435 \u0438 \u043d\u0430\u0440\u0443\u0447\u0438\",\"blackFridayOffer\":\"\u0418\u0441\u043a\u043e\u0440\u0438\u0441\u0442\u0438 Cyber Monday \u043f\u043e\u043d\u0443\u0434\u0443\",\"subscribeAndBuy\":\"\u041f\u0440\u0435\u0442\u043f\u043b\u0430\u0442\u0438 \u0441\u0435 \u0438 \u043a\u0443\u043f\u0438\",\"subscribeAndBuyAccessibilityFormat\":\"\u041f\u0440\u0435\u0442\u043f\u043b\u0430\u0442\u0438 \u0441\u0435 \u0438 \u043a\u0443\u043f\u0438 \u043e\u0434 %@\"},\"sv\":{\"cartSubscribeAndCheckout\":\"Prenumerera och betala\",\"blackFridayOffer\":\"H\u00e4mta Cyber Monday-erbjudandet\",\"subscribeAndBuy\":\"Prenumerera och k\u00f6p\",\"subscribeAndBuyAccessibilityFormat\":\"Prenumerera och k\u00f6p fr\u00e5n %@\"},\"ta\":{\"cartSubscribeAndCheckout\":\"\u0b9a\u0ba8\u0bcd\u0ba4\u0bbe \u0baa\u0bc6\u0bb1\u0bcd\u0bb1\u0bc1 \u0b9a\u0bc6\u0b95\u0bcd\u0b85\u0bb5\u0bc1\u0b9f\u0bcd\",\"blackFridayOffer\":\"\u0b9a\u0bc8\u0baa\u0bb0\u0bcd \u0bae\u0ba3\u0bcd\u0b9f\u0bc7 \u0b9a\u0bb2\u0bc1\u0b95\u0bc8\u0baf\u0bc8\u0baa\u0bcd \u0baa\u0bc6\u0bb1\u0bb5\u0bc1\u0bae\u0bcd\",\"subscribeAndBuy\":\"\u0b9a\u0ba8\u0bcd\u0ba4\u0bbe \u0baa\u0bc6\u0bb1\u0bcd\u0bb1\u0bc1 \u0bb5\u0bbe\u0b99\u0bcd\u0b95\u0bb5\u0bc1\u0bae\u0bcd\",\"subscribeAndBuyAccessibilityFormat\":\"\u0b9a\u0ba8\u0bcd\u0ba4\u0bbe \u0baa\u0bc6\u0bb1\u0bcd\u0bb1\u0bc1 %@ \u0b87\u0b9f\u0bae\u0bbf\u0bb0\u0bc1\u0ba8\u0bcd\u0ba4\u0bc1 \u0bb5\u0bbe\u0b99\u0bcd\u0b95\u0bb5\u0bc1\u0bae\u0bcd\"},\"th\":{\"cartSubscribeAndCheckout\":\"\u0e2a\u0e21\u0e31\u0e04\u0e23\u0e2a\u0e21\u0e32\u0e0a\u0e34\u0e01\u0e41\u0e25\u0e30\u0e0a\u0e33\u0e23\u0e30\u0e40\u0e07\u0e34\u0e19\",\"blackFridayOffer\":\"\u0e23\u0e31\u0e1a\u0e02\u0e49\u0e2d\u0e40\u0e2a\u0e19\u0e2d\u0e44\u0e0b\u0e40\u0e1a\u0e2d\u0e23\u0e4c\u0e21\u0e31\u0e19\u0e40\u0e14\u0e22\u0e4c\",\"subscribeAndBuy\":\"\u0e2a\u0e21\u0e31\u0e04\u0e23\u0e2a\u0e21\u0e32\u0e0a\u0e34\u0e01\u0e41\u0e25\u0e30\u0e0b\u0e37\u0e49\u0e2d\",\"subscribeAndBuyAccessibilityFormat\":\"\u0e2a\u0e21\u0e31\u0e04\u0e23\u0e2a\u0e21\u0e32\u0e0a\u0e34\u0e01\u0e41\u0e25\u0e30\u0e0b\u0e37\u0e49\u0e2d\u0e08\u0e32\u0e01 %@\"},\"tr\":{\"cartSubscribeAndCheckout\":\"Abone ol ve \u00f6demeye ge\u00e7\",\"blackFridayOffer\":\"Cyber Monday f\u0131rsat\u0131n\u0131 yakala\",\"subscribeAndBuy\":\"Abone ol ve sat\u0131n al\",\"subscribeAndBuyAccessibilityFormat\":\"Abone ol ve %@ \u00fczerinden sat\u0131n al\"},\"uk\":{\"cartSubscribeAndCheckout\":\"\u041f\u0456\u0434\u043f\u0438\u0441\u0430\u0442\u0438\u0441\u044f \u0439 \u0437\u0430\u043c\u043e\u0432\u0438\u0442\u0438\",\"blackFridayOffer\":\"\u041e\u0442\u0440\u0438\u043c\u0430\u0442\u0438 \u043f\u0440\u043e\u043f\u043e\u0437\u0438\u0446\u0456\u044e Cyber Monday\",\"subscribeAndBuy\":\"\u041f\u0456\u0434\u043f\u0438\u0441\u0430\u0442\u0438\u0441\u044f \u0439 \u043a\u0443\u043f\u0438\u0442\u0438\",\"subscribeAndBuyAccessibilityFormat\":\"\u041f\u0456\u0434\u043f\u0438\u0441\u0430\u0442\u0438\u0441\u044f \u0439 \u043a\u0443\u043f\u0438\u0442\u0438 \u0443 %@\"},\"vi\":{\"cartSubscribeAndCheckout\":\"\u0110\u0103ng k\u00fd v\u00e0 thanh to\u00e1n\",\"blackFridayOffer\":\"Nh\u1eadn \u01b0u \u0111\u00e3i Cyber Monday\",\"subscribeAndBuy\":\"\u0110\u0103ng k\u00fd v\u00e0 mua\",\"subscribeAndBuyAccessibilityFormat\":\"\u0110\u0103ng k\u00fd v\u00e0 mua t\u1eeb %@\"},\"zh-Hans\":{\"cartSubscribeAndCheckout\":\"\u8ba2\u9605\u5e76\u7ed3\u7b97\",\"blackFridayOffer\":\"\u9886\u53d6\u7f51\u7edc\u661f\u671f\u4e00\u4f18\u60e0\",\"subscribeAndBuy\":\"\u8ba2\u9605\u5e76\u8d2d\u4e70\",\"subscribeAndBuyAccessibilityFormat\":\"\u8ba2\u9605\u5e76\u4ece %@ \u8d2d\u4e70\"},\"zh-Hant\":{\"cartSubscribeAndCheckout\":\"\u8a02\u95b1\u4e26\u7d50\u5e33\",\"blackFridayOffer\":\"\u9818\u53d6\u7db2\u8cfc\u661f\u671f\u4e00\u512a\u60e0\",\"subscribeAndBuy\":\"\u8a02\u95b1\u4e26\u8cfc\u8cb7\",\"subscribeAndBuyAccessibilityFormat\":\"\u8a02\u95b1\u4e26\u5f9e %@ \u8cfc\u8cb7\"}}}"
+                "value": "{\"localizations\":{\"ar\":{\"cartSubscribeAndCheckout\":\"\u0627\u0634\u062a\u0631\u0643 \u0648\u0623\u0643\u0645\u0644 \u0627\u0644\u0634\u0631\u0627\u0621\",\"blackFridayOffer\":\"\u0627\u062d\u0635\u0644 \u0639\u0644\u0649 \u0639\u0631\u0636 \u0627\u0644\u0627\u062b\u0646\u064a\u0646 \u0627\u0644\u0625\u0644\u0643\u062a\u0631\u0648\u0646\u064a\",\"subscribeAndBuy\":\"\u0627\u0634\u062a\u0631\u0643 \u0648\u0627\u0634\u062a\u0631\u0650\",\"subscribeAndBuyAccessibilityFormat\":\"\u0627\u0634\u062a\u0631\u0643 \u0648\u0627\u0634\u062a\u0631\u0650 \u0645\u0646 %@\",\"buyShoppingAdPromptFormat\":\"\u0627\u0634\u062a\u0631\u0650 \u0647\u0630\u0627 \u0627\u0644\u0645\u0646\u062a\u062c \u0644\u064a: %@\"},\"bg\":{\"cartSubscribeAndCheckout\":\"\u0410\u0431\u043e\u043d\u0438\u0440\u0430\u0439 \u0441\u0435 \u0438 \u043f\u043b\u0430\u0442\u0438\",\"blackFridayOffer\":\"\u0412\u0437\u0435\u043c\u0438 Cyber Monday \u043e\u0444\u0435\u0440\u0442\u0430\u0442\u0430\",\"subscribeAndBuy\":\"\u0410\u0431\u043e\u043d\u0438\u0440\u0430\u0439 \u0441\u0435 \u0438 \u043a\u0443\u043f\u0438\",\"subscribeAndBuyAccessibilityFormat\":\"\u0410\u0431\u043e\u043d\u0438\u0440\u0430\u0439 \u0441\u0435 \u0438 \u043a\u0443\u043f\u0438 \u043e\u0442 %@\",\"buyShoppingAdPromptFormat\":\"\u041a\u0443\u043f\u0438 \u0442\u043e\u0437\u0438 \u043f\u0440\u043e\u0434\u0443\u043a\u0442 \u0437\u0430 \u043c\u0435\u043d: %@\"},\"bn\":{\"cartSubscribeAndCheckout\":\"\u09b8\u09be\u09ac\u09b8\u09cd\u0995\u09cd\u09b0\u09be\u0987\u09ac \u0995\u09b0\u09c7 \u099a\u09c7\u0995\u0986\u0989\u099f \u0995\u09b0\u09c1\u09a8\",\"blackFridayOffer\":\"\u09b8\u09be\u0987\u09ac\u09be\u09b0 \u09ae\u09be\u09a8\u09a1\u09c7 \u0985\u09ab\u09be\u09b0 \u0997\u09cd\u09b0\u09b9\u09a3 \u0995\u09b0\u09c1\u09a8\",\"subscribeAndBuy\":\"\u09b8\u09be\u09ac\u09b8\u09cd\u0995\u09cd\u09b0\u09be\u0987\u09ac \u0995\u09b0\u09c7 \u0995\u09bf\u09a8\u09c1\u09a8\",\"subscribeAndBuyAccessibilityFormat\":\"\u09b8\u09be\u09ac\u09b8\u09cd\u0995\u09cd\u09b0\u09be\u0987\u09ac \u0995\u09b0\u09c7 %@ \u09a5\u09c7\u0995\u09c7 \u0995\u09bf\u09a8\u09c1\u09a8\",\"buyShoppingAdPromptFormat\":\"\u0986\u09ae\u09be\u09b0 \u099c\u09a8\u09cd\u09af \u098f\u0987 \u09aa\u09a3\u09cd\u09af\u099f\u09bf \u0995\u09bf\u09a8\u09c7 \u09a6\u09be\u0993: %@\"},\"ca\":{\"cartSubscribeAndCheckout\":\"Subscriu-te i paga\",\"blackFridayOffer\":\"Obt\u00e9n l'oferta del Cyber Monday\",\"subscribeAndBuy\":\"Subscriu-te i compra\",\"subscribeAndBuyAccessibilityFormat\":\"Subscriu-te i compra a %@\",\"buyShoppingAdPromptFormat\":\"Compra aquest producte per a mi: %@\"},\"cs\":{\"cartSubscribeAndCheckout\":\"P\u0159edplatit a objednat\",\"blackFridayOffer\":\"Vyu\u017e\u00edt nab\u00eddku Cyber Monday\",\"subscribeAndBuy\":\"P\u0159edplatit a koupit\",\"subscribeAndBuyAccessibilityFormat\":\"P\u0159edplatit a koupit od %@\",\"buyShoppingAdPromptFormat\":\"Kup mi tento produkt: %@\"},\"da\":{\"cartSubscribeAndCheckout\":\"Abonner og g\u00e5 til kassen\",\"blackFridayOffer\":\"F\u00e5 Cyber Monday-tilbuddet\",\"subscribeAndBuy\":\"Abonner og k\u00f8b\",\"subscribeAndBuyAccessibilityFormat\":\"Abonner og k\u00f8b hos %@\",\"buyShoppingAdPromptFormat\":\"K\u00f8b dette produkt til mig: %@\"},\"de\":{\"cartSubscribeAndCheckout\":\"Abonnieren und zur Kasse\",\"blackFridayOffer\":\"Cyber-Monday-Angebot sichern\",\"subscribeAndBuy\":\"Abonnieren und kaufen\",\"subscribeAndBuyAccessibilityFormat\":\"Abonnieren und bei %@ kaufen\",\"buyShoppingAdPromptFormat\":\"Kauf dieses Produkt f\u00fcr mich: %@\"},\"el\":{\"cartSubscribeAndCheckout\":\"\u0395\u03b3\u03b3\u03c1\u03b1\u03c6\u03ae \u03ba\u03b1\u03b9 \u03bf\u03bb\u03bf\u03ba\u03bb\u03ae\u03c1\u03c9\u03c3\u03b7 \u03b1\u03b3\u03bf\u03c1\u03ac\u03c2\",\"blackFridayOffer\":\"\u0391\u03c0\u03cc\u03ba\u03c4\u03b7\u03c3\u03b7 \u03c0\u03c1\u03bf\u03c3\u03c6\u03bf\u03c1\u03ac\u03c2 Cyber Monday\",\"subscribeAndBuy\":\"\u0395\u03b3\u03b3\u03c1\u03b1\u03c6\u03ae \u03ba\u03b1\u03b9 \u03b1\u03b3\u03bf\u03c1\u03ac\",\"subscribeAndBuyAccessibilityFormat\":\"\u0395\u03b3\u03b3\u03c1\u03b1\u03c6\u03ae \u03ba\u03b1\u03b9 \u03b1\u03b3\u03bf\u03c1\u03ac \u03b1\u03c0\u03cc %@\",\"buyShoppingAdPromptFormat\":\"\u0391\u03b3\u03cc\u03c1\u03b1\u03c3\u03b5 \u03b1\u03c5\u03c4\u03cc \u03c4\u03bf \u03c0\u03c1\u03bf\u03ca\u03cc\u03bd \u03b3\u03b9\u03b1 \u03bc\u03ad\u03bd\u03b1: %@\"},\"en\":{\"buyShoppingAdPromptFormat\":\"Buy this product for me: %@\"},\"es\":{\"cartSubscribeAndCheckout\":\"Suscribirse y pagar\",\"blackFridayOffer\":\"Obtener oferta de Cyber Monday\",\"subscribeAndBuy\":\"Suscribirse y comprar\",\"subscribeAndBuyAccessibilityFormat\":\"Suscribirse y comprar en %@\",\"buyShoppingAdPromptFormat\":\"Compra este producto por m\u00ed: %@\"},\"fa\":{\"cartSubscribeAndCheckout\":\"\u0627\u0634\u062a\u0631\u0627\u06a9 \u0648 \u067e\u0631\u062f\u0627\u062e\u062a\",\"blackFridayOffer\":\"\u062f\u0631\u06cc\u0627\u0641\u062a \u067e\u06cc\u0634\u0646\u0647\u0627\u062f \u0633\u0627\u06cc\u0628\u0631 \u0645\u0627\u0646\u062f\u06cc\",\"subscribeAndBuy\":\"\u0627\u0634\u062a\u0631\u0627\u06a9 \u0648 \u062e\u0631\u06cc\u062f\",\"subscribeAndBuyAccessibilityFormat\":\"\u0627\u0634\u062a\u0631\u0627\u06a9 \u0648 \u062e\u0631\u06cc\u062f \u0627\u0632 %@\",\"buyShoppingAdPromptFormat\":\"\u0627\u06cc\u0646 \u0645\u062d\u0635\u0648\u0644 \u0631\u0627 \u0628\u0631\u0627\u06cc \u0645\u0646 \u0628\u062e\u0631: %@\"},\"fi\":{\"cartSubscribeAndCheckout\":\"Tilaa ja siirry kassalle\",\"blackFridayOffer\":\"Lunasta Cyber Monday -tarjous\",\"subscribeAndBuy\":\"Tilaa ja osta\",\"subscribeAndBuyAccessibilityFormat\":\"Tilaa ja osta myyj\u00e4lt\u00e4 %@\",\"buyShoppingAdPromptFormat\":\"Osta t\u00e4m\u00e4 tuote minulle: %@\"},\"fil\":{\"cartSubscribeAndCheckout\":\"Mag-subscribe & mag-checkout\",\"blackFridayOffer\":\"Kunin ang Cyber Monday Offer\",\"subscribeAndBuy\":\"Mag-subscribe & bumili\",\"subscribeAndBuyAccessibilityFormat\":\"Mag-subscribe at bumili mula sa %@\",\"buyShoppingAdPromptFormat\":\"Bilhin mo ang produktong ito para sa akin: %@\"},\"fr\":{\"cartSubscribeAndCheckout\":\"S'abonner et commander\",\"blackFridayOffer\":\"Profiter de l'offre Cyber Monday\",\"subscribeAndBuy\":\"S'abonner et acheter\",\"subscribeAndBuyAccessibilityFormat\":\"S'abonner et acheter chez %@\",\"buyShoppingAdPromptFormat\":\"Ach\u00e8te ce produit pour moi : %@\"},\"gu\":{\"cartSubscribeAndCheckout\":\"\u0ab8\u0aac\u0acd\u0ab8\u0acd\u0a95\u0acd\u0ab0\u0abe\u0a87\u0aac \u0a95\u0ab0\u0ac0\u0aa8\u0ac7 \u0a9a\u0ac7\u0a95\u0a86\u0a89\u0a9f \u0a95\u0ab0\u0acb\",\"blackFridayOffer\":\"\u0ab8\u0abe\u0aaf\u0aac\u0ab0 \u0aae\u0a82\u0aa1\u0ac7 \u0a91\u0aab\u0ab0 \u0aae\u0ac7\u0ab3\u0ab5\u0acb\",\"subscribeAndBuy\":\"\u0ab8\u0aac\u0acd\u0ab8\u0acd\u0a95\u0acd\u0ab0\u0abe\u0a87\u0aac \u0a95\u0ab0\u0ac0\u0aa8\u0ac7 \u0a96\u0ab0\u0ac0\u0aa6\u0acb\",\"subscribeAndBuyAccessibilityFormat\":\"\u0ab8\u0aac\u0acd\u0ab8\u0acd\u0a95\u0acd\u0ab0\u0abe\u0a87\u0aac \u0a95\u0ab0\u0ac0\u0aa8\u0ac7 %@ \u0aaa\u0ab0\u0aa5\u0ac0 \u0a96\u0ab0\u0ac0\u0aa6\u0acb\",\"buyShoppingAdPromptFormat\":\"\u0aae\u0abe\u0ab0\u0abe \u0aae\u0abe\u0a9f\u0ac7 \u0a86 \u0aaa\u0acd\u0ab0\u0acb\u0aa1\u0a95\u0acd\u0a9f \u0a96\u0ab0\u0ac0\u0aa6\u0acb: %@\"},\"he\":{\"cartSubscribeAndCheckout\":\"\u05d4\u05e8\u05e9\u05de\u05d4 \u05d5\u05de\u05e2\u05d1\u05e8 \u05dc\u05e7\u05d5\u05e4\u05d4\",\"blackFridayOffer\":\"\u05de\u05d9\u05de\u05d5\u05e9 \u05de\u05d1\u05e6\u05e2 \u05e1\u05d9\u05d9\u05d1\u05e8 \u05de\u05d0\u05e0\u05d3\u05d9\u05d9\",\"subscribeAndBuy\":\"\u05d4\u05e8\u05e9\u05de\u05d4 \u05d5\u05e8\u05db\u05d9\u05e9\u05d4\",\"subscribeAndBuyAccessibilityFormat\":\"\u05d4\u05e8\u05e9\u05de\u05d4 \u05d5\u05e8\u05db\u05d9\u05e9\u05d4 \u05de\u05be%@\",\"buyShoppingAdPromptFormat\":\"\u05e7\u05e0\u05d4 \u05d0\u05ea \u05d4\u05de\u05d5\u05e6\u05e8 \u05d4\u05d6\u05d4 \u05d1\u05e9\u05d1\u05d9\u05dc\u05d9: %@\"},\"hi\":{\"cartSubscribeAndCheckout\":\"\u0938\u092c\u0938\u094d\u0915\u094d\u0930\u093e\u0907\u092c \u0915\u0930\u0915\u0947 \u091a\u0947\u0915\u0906\u0909\u091f \u0915\u0930\u0947\u0902\",\"blackFridayOffer\":\"\u0938\u093e\u0907\u092c\u0930 \u092e\u0902\u0921\u0947 \u0911\u092b\u093c\u0930 \u0915\u094d\u0932\u0947\u092e \u0915\u0930\u0947\u0902\",\"subscribeAndBuy\":\"\u0938\u092c\u0938\u094d\u0915\u094d\u0930\u093e\u0907\u092c \u0915\u0930\u0915\u0947 \u0916\u0930\u0940\u0926\u0947\u0902\",\"subscribeAndBuyAccessibilityFormat\":\"\u0938\u092c\u0938\u094d\u0915\u094d\u0930\u093e\u0907\u092c \u0915\u0930\u0915\u0947 %@ \u0938\u0947 \u0916\u0930\u0940\u0926\u0947\u0902\",\"buyShoppingAdPromptFormat\":\"\u092e\u0947\u0930\u0947 \u0932\u093f\u090f \u092f\u0939 \u092a\u094d\u0930\u094b\u0921\u0915\u094d\u091f \u0916\u0930\u0940\u0926\u094b: %@\"},\"hr\":{\"cartSubscribeAndCheckout\":\"Pretplati se i naru\u010di\",\"blackFridayOffer\":\"Iskoristi Cyber Monday ponudu\",\"subscribeAndBuy\":\"Pretplati se i kupi\",\"subscribeAndBuyAccessibilityFormat\":\"Pretplati se i kupi od %@\",\"buyShoppingAdPromptFormat\":\"Kupi ovaj proizvod za mene: %@\"},\"hu\":{\"cartSubscribeAndCheckout\":\"El\u0151fizet\u00e9s \u00e9s megrendel\u00e9s\",\"blackFridayOffer\":\"Cyber Monday-aj\u00e1nlat ig\u00e9nyl\u00e9se\",\"subscribeAndBuy\":\"El\u0151fizet\u00e9s \u00e9s v\u00e1s\u00e1rl\u00e1s\",\"subscribeAndBuyAccessibilityFormat\":\"El\u0151fizet\u00e9s \u00e9s v\u00e1s\u00e1rl\u00e1s az elad\u00f3t\u00f3l: %@\",\"buyShoppingAdPromptFormat\":\"Vedd meg nekem ezt a term\u00e9ket: %@\"},\"id\":{\"cartSubscribeAndCheckout\":\"Berlangganan dan bayar\",\"blackFridayOffer\":\"Klaim promo Cyber Monday\",\"subscribeAndBuy\":\"Berlangganan dan beli\",\"subscribeAndBuyAccessibilityFormat\":\"Berlangganan dan beli dari %@\",\"buyShoppingAdPromptFormat\":\"Belikan produk ini untukku: %@\"},\"it\":{\"cartSubscribeAndCheckout\":\"Abbonati e ordina\",\"blackFridayOffer\":\"Riscatta l'offerta Cyber Monday\",\"subscribeAndBuy\":\"Abbonati e acquista\",\"subscribeAndBuyAccessibilityFormat\":\"Abbonati e acquista da %@\",\"buyShoppingAdPromptFormat\":\"Compra questo prodotto per me: %@\"},\"ja\":{\"cartSubscribeAndCheckout\":\"\u30b5\u30d6\u30b9\u30af\u30e9\u30a4\u30d6\u3057\u3066\u6ce8\u6587\u624b\u7d9a\u304d\u3078\",\"blackFridayOffer\":\"\u30b5\u30a4\u30d0\u30fc\u30de\u30f3\u30c7\u30fc\u30aa\u30d5\u30a1\u30fc\u3092\u53d7\u3051\u53d6\u308b\",\"subscribeAndBuy\":\"\u30b5\u30d6\u30b9\u30af\u30e9\u30a4\u30d6\u3057\u3066\u8cfc\u5165\",\"subscribeAndBuyAccessibilityFormat\":\"\u30b5\u30d6\u30b9\u30af\u30e9\u30a4\u30d6\u3057\u3066%@\u3067\u8cfc\u5165\",\"buyShoppingAdPromptFormat\":\"\u3053\u306e\u5546\u54c1\u3092\u8cfc\u5165\u3057\u3066\u304f\u3060\u3055\u3044: %@\"},\"kn\":{\"cartSubscribeAndCheckout\":\"\u0c9a\u0c82\u0ca6\u0cbe\u0ca6\u0cbe\u0cb0\u0cb0\u0cbe\u0c97\u0cbf \u0c9a\u0cc6\u0c95\u0ccd\u200c\u0c94\u0c9f\u0ccd \u0cae\u0cbe\u0ca1\u0cbf\",\"blackFridayOffer\":\"\u0cb8\u0cc8\u0cac\u0cb0\u0ccd \u0cae\u0c82\u0ca1\u0cc7 \u0c86\u0cab\u0cb0\u0ccd \u0caa\u0ca1\u0cc6\u0caf\u0cbf\u0cb0\u0cbf\",\"subscribeAndBuy\":\"\u0c9a\u0c82\u0ca6\u0cbe\u0ca6\u0cbe\u0cb0\u0cb0\u0cbe\u0c97\u0cbf \u0c96\u0cb0\u0cc0\u0ca6\u0cbf\u0cb8\u0cbf\",\"subscribeAndBuyAccessibilityFormat\":\"\u0c9a\u0c82\u0ca6\u0cbe\u0ca6\u0cbe\u0cb0\u0cb0\u0cbe\u0c97\u0cbf %@ \u0ca8\u0cbf\u0c82\u0ca6 \u0c96\u0cb0\u0cc0\u0ca6\u0cbf\u0cb8\u0cbf\",\"buyShoppingAdPromptFormat\":\"\u0ca8\u0ca8\u0c97\u0cbe\u0c97\u0cbf \u0c88 \u0c89\u0ca4\u0ccd\u0caa\u0ca8\u0ccd\u0ca8\u0cb5\u0ca8\u0ccd\u0ca8\u0cc1 \u0c96\u0cb0\u0cc0\u0ca6\u0cbf\u0cb8\u0cbf: %@\"},\"ko\":{\"cartSubscribeAndCheckout\":\"\uad6c\ub3c5\ud558\uace0 \uc8fc\ubb38\ud558\uae30\",\"blackFridayOffer\":\"\uc0ac\uc774\ubc84 \uba3c\ub370\uc774 \ud61c\ud0dd \ubc1b\uae30\",\"subscribeAndBuy\":\"\uad6c\ub3c5\ud558\uace0 \uad6c\ub9e4\ud558\uae30\",\"subscribeAndBuyAccessibilityFormat\":\"\uad6c\ub3c5\ud558\uace0 %@\uc5d0\uc11c \uad6c\ub9e4\ud558\uae30\",\"buyShoppingAdPromptFormat\":\"\uc774 \uc0c1\ud488\uc744 \uad6c\ub9e4\ud574 \uc918: %@\"},\"mr\":{\"cartSubscribeAndCheckout\":\"\u0938\u0926\u0938\u094d\u092f\u0924\u093e \u0918\u0947\u090a\u0928 \u091a\u0947\u0915\u0906\u0909\u091f \u0915\u0930\u093e\",\"blackFridayOffer\":\"\u0938\u093e\u092f\u092c\u0930 \u092e\u0902\u0921\u0947 \u0911\u092b\u0930 \u092e\u093f\u0933\u0935\u093e\",\"subscribeAndBuy\":\"\u0938\u0926\u0938\u094d\u092f\u0924\u093e \u0918\u0947\u090a\u0928 \u0916\u0930\u0947\u0926\u0940 \u0915\u0930\u093e\",\"subscribeAndBuyAccessibilityFormat\":\"\u0938\u0926\u0938\u094d\u092f\u0924\u093e \u0918\u0947\u090a\u0928 %@ \u0915\u0921\u0942\u0928 \u0916\u0930\u0947\u0926\u0940 \u0915\u0930\u093e\",\"buyShoppingAdPromptFormat\":\"\u092e\u093e\u091d\u094d\u092f\u093e\u0938\u093e\u0920\u0940 \u0939\u0947 \u0909\u0924\u094d\u092a\u093e\u0926\u0928 \u0916\u0930\u0947\u0926\u0940 \u0915\u0930: %@\"},\"ms\":{\"cartSubscribeAndCheckout\":\"Langgan dan bayar\",\"blackFridayOffer\":\"Dapatkan tawaran Cyber Monday\",\"subscribeAndBuy\":\"Langgan dan beli\",\"subscribeAndBuyAccessibilityFormat\":\"Langgan dan beli dari %@\",\"buyShoppingAdPromptFormat\":\"Belikan produk ini untuk saya: %@\"},\"nb\":{\"cartSubscribeAndCheckout\":\"Abonner og g\u00e5 til kassen\",\"blackFridayOffer\":\"F\u00e5 Cyber Monday-tilbudet\",\"subscribeAndBuy\":\"Abonner og kj\u00f8p\",\"subscribeAndBuyAccessibilityFormat\":\"Abonner og kj\u00f8p fra %@\",\"buyShoppingAdPromptFormat\":\"Kj\u00f8p dette produktet for meg: %@\"},\"nl\":{\"cartSubscribeAndCheckout\":\"Abonneren en afrekenen\",\"blackFridayOffer\":\"Cyber Monday-aanbieding claimen\",\"subscribeAndBuy\":\"Abonneren en kopen\",\"subscribeAndBuyAccessibilityFormat\":\"Abonneren en kopen bij %@\",\"buyShoppingAdPromptFormat\":\"Koop dit product voor me: %@\"},\"pl\":{\"cartSubscribeAndCheckout\":\"Subskrybuj i przejd\u017a do kasy\",\"blackFridayOffer\":\"Odbierz ofert\u0119 Cyber Monday\",\"subscribeAndBuy\":\"Subskrybuj i kup\",\"subscribeAndBuyAccessibilityFormat\":\"Subskrybuj i kup od %@\",\"buyShoppingAdPromptFormat\":\"Kup dla mnie ten produkt: %@\"},\"pt\":{\"cartSubscribeAndCheckout\":\"Assinar e finalizar compra\",\"blackFridayOffer\":\"Resgatar oferta da Cyber Monday\",\"subscribeAndBuy\":\"Assinar e comprar\",\"subscribeAndBuyAccessibilityFormat\":\"Assinar e comprar em %@\",\"buyShoppingAdPromptFormat\":\"Compre este produto para mim: %@\"},\"ro\":{\"cartSubscribeAndCheckout\":\"Aboneaz\u0103-te \u0219i pl\u0103te\u0219te\",\"blackFridayOffer\":\"Ob\u021bine oferta Cyber Monday\",\"subscribeAndBuy\":\"Aboneaz\u0103-te \u0219i cump\u0103r\u0103\",\"subscribeAndBuyAccessibilityFormat\":\"Aboneaz\u0103-te \u0219i cump\u0103r\u0103 de la %@\",\"buyShoppingAdPromptFormat\":\"Cump\u0103r\u0103 acest produs pentru mine: %@\"},\"ru\":{\"cartSubscribeAndCheckout\":\"\u041f\u043e\u0434\u043f\u0438\u0441\u0430\u0442\u044c\u0441\u044f \u0438 \u043e\u0444\u043e\u0440\u043c\u0438\u0442\u044c \u0437\u0430\u043a\u0430\u0437\",\"blackFridayOffer\":\"\u041f\u043e\u043b\u0443\u0447\u0438\u0442\u044c \u043f\u0440\u0435\u0434\u043b\u043e\u0436\u0435\u043d\u0438\u0435 Cyber Monday\",\"subscribeAndBuy\":\"\u041f\u043e\u0434\u043f\u0438\u0441\u0430\u0442\u044c\u0441\u044f \u0438 \u043a\u0443\u043f\u0438\u0442\u044c\",\"subscribeAndBuyAccessibilityFormat\":\"\u041f\u043e\u0434\u043f\u0438\u0441\u0430\u0442\u044c\u0441\u044f \u0438 \u043a\u0443\u043f\u0438\u0442\u044c \u0443 %@\",\"buyShoppingAdPromptFormat\":\"\u041a\u0443\u043f\u0438 \u0434\u043b\u044f \u043c\u0435\u043d\u044f \u044d\u0442\u043e\u0442 \u0442\u043e\u0432\u0430\u0440: %@\"},\"sk\":{\"cartSubscribeAndCheckout\":\"Predplati\u0165 a objedna\u0165\",\"blackFridayOffer\":\"Vyu\u017ei\u0165 ponuku Cyber Monday\",\"subscribeAndBuy\":\"Predplati\u0165 a k\u00fapi\u0165\",\"subscribeAndBuyAccessibilityFormat\":\"Predplati\u0165 a k\u00fapi\u0165 od predajcu %@\",\"buyShoppingAdPromptFormat\":\"K\u00fap mi tento produkt: %@\"},\"sr\":{\"cartSubscribeAndCheckout\":\"\u041f\u0440\u0435\u0442\u043f\u043b\u0430\u0442\u0438 \u0441\u0435 \u0438 \u043d\u0430\u0440\u0443\u0447\u0438\",\"blackFridayOffer\":\"\u0418\u0441\u043a\u043e\u0440\u0438\u0441\u0442\u0438 Cyber Monday \u043f\u043e\u043d\u0443\u0434\u0443\",\"subscribeAndBuy\":\"\u041f\u0440\u0435\u0442\u043f\u043b\u0430\u0442\u0438 \u0441\u0435 \u0438 \u043a\u0443\u043f\u0438\",\"subscribeAndBuyAccessibilityFormat\":\"\u041f\u0440\u0435\u0442\u043f\u043b\u0430\u0442\u0438 \u0441\u0435 \u0438 \u043a\u0443\u043f\u0438 \u043e\u0434 %@\",\"buyShoppingAdPromptFormat\":\"\u041a\u0443\u043f\u0438 \u043e\u0432\u0430\u0458 \u043f\u0440\u043e\u0438\u0437\u0432\u043e\u0434 \u0437\u0430 \u043c\u0435\u043d\u0435: %@\"},\"sv\":{\"cartSubscribeAndCheckout\":\"Prenumerera och betala\",\"blackFridayOffer\":\"H\u00e4mta Cyber Monday-erbjudandet\",\"subscribeAndBuy\":\"Prenumerera och k\u00f6p\",\"subscribeAndBuyAccessibilityFormat\":\"Prenumerera och k\u00f6p fr\u00e5n %@\",\"buyShoppingAdPromptFormat\":\"K\u00f6p den h\u00e4r produkten \u00e5t mig: %@\"},\"ta\":{\"cartSubscribeAndCheckout\":\"\u0b9a\u0ba8\u0bcd\u0ba4\u0bbe \u0baa\u0bc6\u0bb1\u0bcd\u0bb1\u0bc1 \u0b9a\u0bc6\u0b95\u0bcd\u0b85\u0bb5\u0bc1\u0b9f\u0bcd\",\"blackFridayOffer\":\"\u0b9a\u0bc8\u0baa\u0bb0\u0bcd \u0bae\u0ba3\u0bcd\u0b9f\u0bc7 \u0b9a\u0bb2\u0bc1\u0b95\u0bc8\u0baf\u0bc8\u0baa\u0bcd \u0baa\u0bc6\u0bb1\u0bb5\u0bc1\u0bae\u0bcd\",\"subscribeAndBuy\":\"\u0b9a\u0ba8\u0bcd\u0ba4\u0bbe \u0baa\u0bc6\u0bb1\u0bcd\u0bb1\u0bc1 \u0bb5\u0bbe\u0b99\u0bcd\u0b95\u0bb5\u0bc1\u0bae\u0bcd\",\"subscribeAndBuyAccessibilityFormat\":\"\u0b9a\u0ba8\u0bcd\u0ba4\u0bbe \u0baa\u0bc6\u0bb1\u0bcd\u0bb1\u0bc1 %@ \u0b87\u0b9f\u0bae\u0bbf\u0bb0\u0bc1\u0ba8\u0bcd\u0ba4\u0bc1 \u0bb5\u0bbe\u0b99\u0bcd\u0b95\u0bb5\u0bc1\u0bae\u0bcd\",\"buyShoppingAdPromptFormat\":\"\u0b8e\u0ba9\u0b95\u0bcd\u0b95\u0bbe\u0b95 \u0b87\u0ba8\u0bcd\u0ba4\u0ba4\u0bcd \u0ba4\u0baf\u0bbe\u0bb0\u0bbf\u0baa\u0bcd\u0baa\u0bc8 \u0bb5\u0bbe\u0b99\u0bcd\u0b95\u0bb5\u0bc1\u0bae\u0bcd: %@\"},\"th\":{\"cartSubscribeAndCheckout\":\"\u0e2a\u0e21\u0e31\u0e04\u0e23\u0e2a\u0e21\u0e32\u0e0a\u0e34\u0e01\u0e41\u0e25\u0e30\u0e0a\u0e33\u0e23\u0e30\u0e40\u0e07\u0e34\u0e19\",\"blackFridayOffer\":\"\u0e23\u0e31\u0e1a\u0e02\u0e49\u0e2d\u0e40\u0e2a\u0e19\u0e2d\u0e44\u0e0b\u0e40\u0e1a\u0e2d\u0e23\u0e4c\u0e21\u0e31\u0e19\u0e40\u0e14\u0e22\u0e4c\",\"subscribeAndBuy\":\"\u0e2a\u0e21\u0e31\u0e04\u0e23\u0e2a\u0e21\u0e32\u0e0a\u0e34\u0e01\u0e41\u0e25\u0e30\u0e0b\u0e37\u0e49\u0e2d\",\"subscribeAndBuyAccessibilityFormat\":\"\u0e2a\u0e21\u0e31\u0e04\u0e23\u0e2a\u0e21\u0e32\u0e0a\u0e34\u0e01\u0e41\u0e25\u0e30\u0e0b\u0e37\u0e49\u0e2d\u0e08\u0e32\u0e01 %@\",\"buyShoppingAdPromptFormat\":\"\u0e0b\u0e37\u0e49\u0e2d\u0e2a\u0e34\u0e19\u0e04\u0e49\u0e32\u0e19\u0e35\u0e49\u0e43\u0e2b\u0e49\u0e09\u0e31\u0e19: %@\"},\"tr\":{\"cartSubscribeAndCheckout\":\"Abone ol ve \u00f6demeye ge\u00e7\",\"blackFridayOffer\":\"Cyber Monday f\u0131rsat\u0131n\u0131 yakala\",\"subscribeAndBuy\":\"Abone ol ve sat\u0131n al\",\"subscribeAndBuyAccessibilityFormat\":\"Abone ol ve %@ \u00fczerinden sat\u0131n al\",\"buyShoppingAdPromptFormat\":\"Bu \u00fcr\u00fcn\u00fc benim i\u00e7in sat\u0131n al: %@\"},\"uk\":{\"cartSubscribeAndCheckout\":\"\u041f\u0456\u0434\u043f\u0438\u0441\u0430\u0442\u0438\u0441\u044f \u0439 \u0437\u0430\u043c\u043e\u0432\u0438\u0442\u0438\",\"blackFridayOffer\":\"\u041e\u0442\u0440\u0438\u043c\u0430\u0442\u0438 \u043f\u0440\u043e\u043f\u043e\u0437\u0438\u0446\u0456\u044e Cyber Monday\",\"subscribeAndBuy\":\"\u041f\u0456\u0434\u043f\u0438\u0441\u0430\u0442\u0438\u0441\u044f \u0439 \u043a\u0443\u043f\u0438\u0442\u0438\",\"subscribeAndBuyAccessibilityFormat\":\"\u041f\u0456\u0434\u043f\u0438\u0441\u0430\u0442\u0438\u0441\u044f \u0439 \u043a\u0443\u043f\u0438\u0442\u0438 \u0443 %@\",\"buyShoppingAdPromptFormat\":\"\u041a\u0443\u043f\u0438 \u0434\u043b\u044f \u043c\u0435\u043d\u0435 \u0446\u0435\u0439 \u0442\u043e\u0432\u0430\u0440: %@\"},\"vi\":{\"cartSubscribeAndCheckout\":\"\u0110\u0103ng k\u00fd v\u00e0 thanh to\u00e1n\",\"blackFridayOffer\":\"Nh\u1eadn \u01b0u \u0111\u00e3i Cyber Monday\",\"subscribeAndBuy\":\"\u0110\u0103ng k\u00fd v\u00e0 mua\",\"subscribeAndBuyAccessibilityFormat\":\"\u0110\u0103ng k\u00fd v\u00e0 mua t\u1eeb %@\",\"buyShoppingAdPromptFormat\":\"Mua s\u1ea3n ph\u1ea9m n\u00e0y cho t\u00f4i: %@\"},\"zh-Hans\":{\"cartSubscribeAndCheckout\":\"\u8ba2\u9605\u5e76\u7ed3\u7b97\",\"blackFridayOffer\":\"\u9886\u53d6\u7f51\u7edc\u661f\u671f\u4e00\u4f18\u60e0\",\"subscribeAndBuy\":\"\u8ba2\u9605\u5e76\u8d2d\u4e70\",\"subscribeAndBuyAccessibilityFormat\":\"\u8ba2\u9605\u5e76\u4ece %@ \u8d2d\u4e70\",\"buyShoppingAdPromptFormat\":\"\u5e2e\u6211\u8d2d\u4e70\u8fd9\u4e2a\u5546\u54c1\uff1a%@\"},\"zh-Hant\":{\"cartSubscribeAndCheckout\":\"\u8a02\u95b1\u4e26\u7d50\u5e33\",\"blackFridayOffer\":\"\u9818\u53d6\u7db2\u8cfc\u661f\u671f\u4e00\u512a\u60e0\",\"subscribeAndBuy\":\"\u8a02\u95b1\u4e26\u8cfc\u8cb7\",\"subscribeAndBuyAccessibilityFormat\":\"\u8a02\u95b1\u4e26\u5f9e %@ \u8cfc\u8cb7\",\"buyShoppingAdPromptFormat\":\"\u5e6b\u6211\u8cfc\u8cb7\u9019\u500b\u5546\u54c1\uff1a%@\"}}}"
             },
             "grok_bot_flight_airline_logos": {
                 "value": "{\"2K\":\"https://media.x.ai/v1/custom/grok-bot-airline-logos/2k-d2d9f485.png\",\"3U\":\"https://media.x.ai/v1/custom/grok-bot-airline-logos/3u-24cf0517.png\",\"4C\":\"https://media.x.ai/v1/custom/grok-bot-airline-logos/4c-f1a62bce.png\",\"4Z\":\"https://media.x.ai/v1/custom/grok-bot-airline-logos/4z-6c89cba7.png\",\"5J\":\"https://media.x.ai/v1/custom/grok-bot-airline-logos/5j-686af5c7.png\",\"6E\":\"https://media.x.ai/v1/custom/grok-bot-airline-logos/6e-6de556e8.png\",\"7C\":\"https://media.x.ai/v1/custom/grok-bot-airline-logos/7c-62447883.png\",\"9C\":\"https://media.x.ai/v1/custom/grok-bot-airline-logos/9c-3ff42676.png\",\"A3\":\"https://media.x.ai/v1/custom/grok-bot-airline-logos/a3-be1f7e3d.png\",\"A9\":\"https://media.x.ai/v1/custom/grok-bot-airline-logos/a9-dcccd8a4.png\",\"AA\":\"https://media.x.ai/v1/custom/grok-bot-airline-logos/aa-d95b8d52.png\",\"AC\":\"https://media.x.ai/v1/custom/grok-bot-airline-logos/ac-1db85e84.png\",\"AD\":\"https://media.x.ai/v1/custom/grok-bot-airline-logos/ad-a0dfb26f.png\",\"AF\":\"https://media.x.ai/v1/custom/grok-bot-airline-logos/af-87a4287a.png\",\"AH\":\"https://media.x.ai/v1/custom/grok-bot-airline-logos/ah-a9c3f6cc.png\",\"AI\":\"https://media.x.ai/v1/custom/grok-bot-airline-logos/ai-4fa62ae3.png\",\"AK\":\"https://media.x.ai/v1/custom/grok-bot-airline-logos/ak-0811c09b.png\",\"AM\":\"https://media.x.ai/v1/custom/grok-bot-airline-logos/am-59b13062.png\",\"AR\":\"https://media.x.ai/v1/custom/grok-bot-airline-logos/ar-30a26e0e.png\",\"AS\":\"https://media.x.ai/v1/custom/grok-bot-airline-logos/as-97bd9b19.png\",\"AT\":\"https://media.x.ai/v1/custom/grok-bot-airline-logos/at-a3995db4.png\",\"AV\":\"https://media.x.ai/v1/custom/grok-bot-airline-logos/av-4cbe2b88.png\",\"AY\":\"https://media.x.ai/v1/custom/grok-bot-airline-logos/ay-40fab727.png\",\"AZ\":\"https://media.x.ai/v1/custom/grok-bot-airline-logos/az-ad8206d8.png\",\"B6\":\"https://media.x.ai/v1/custom/grok-bot-airline-logos/b6-32e59c91.png\",\"BA\":\"https://media.x.ai/v1/custom/grok-bot-airline-logos/ba-078e8d8c.png\",\"BG\":\"https://media.x.ai/v1/custom/grok-bot-airline-logos/bg-1a550f6f.png\",\"BI\":\"https://media.x.ai/v1/custom/grok-bot-airline-logos/bi-5c648c07.png\",\"BR\":\"https://media.x.ai/v1/custom/grok-bot-airline-logos/br-a0476346.png\",\"BT\":\"https://media.x.ai/v1/custom/grok-bot-airline-logos/bt-cb510c90.png\",\"BW\":\"https://media.x.ai/v1/custom/grok-bot-airline-logos/bw-00a229cd.png\",\"BX\":\"https://media.x.ai/v1/custom/grok-bot-airline-logos/bx-74115d6d.png\",\"CA\":\"https://media.x.ai/v1/custom/grok-bot-airline-logos/ca-e727f090.png\",\"CI\":\"https://media.x.ai/v1/custom/grok-bot-airline-logos/ci-553d5ce6.png\",\"CM\":\"https://media.x.ai/v1/custom/grok-bot-airline-logos/cm-6668ac5b.png\",\"CX\":\"https://media.x.ai/v1/custom/grok-bot-airline-logos/cx-3e85a3bc.png\",\"CZ\":\"https://media.x.ai/v1/custom/grok-bot-airline-logos/cz-3ec67fda.png\",\"D7\":\"https://media.x.ai/v1/custom/grok-bot-airline-logos/d7-02b854a1.png\",\"D8\":\"https://media.x.ai/v1/custom/grok-bot-airline-logos/d8-fcc7cea5.png\",\"DD\":\"https://media.x.ai/v1/custom/grok-bot-airline-logos/dd-e7438f40.png\",\"DE\":\"https://media.x.ai/v1/custom/grok-bot-airline-logos/de-184ad0fc.png\",\"DL\":\"https://media.x.ai/v1/custom/grok-bot-airline-logos/dl-0f9a47d8.png\",\"DS\":\"https://media.x.ai/v1/custom/grok-bot-airline-logos/ds-89573beb.png\",\"DT\":\"https://media.x.ai/v1/custom/grok-bot-airline-logos/dt-1f50ac4c.png\",\"DY\":\"https://media.x.ai/v1/custom/grok-bot-airline-logos/dy-20ae6e27.png\",\"EC\":\"https://media.x.ai/v1/custom/grok-bot-airline-logos/ec-b2f0e2fc.png\",\"EI\":\"https://media.x.ai/v1/custom/grok-bot-airline-logos/ei-bbab5dc3.png\",\"EK\":\"https://media.x.ai/v1/custom/grok-bot-airline-logos/ek-490b1572.png\",\"ET\":\"https://media.x.ai/v1/custom/grok-bot-airline-logos/et-341f467d.png\",\"EW\":\"https://media.x.ai/v1/custom/grok-bot-airline-logos/ew-4f7ae6ef.png\",\"EY\":\"https://media.x.ai/v1/custom/grok-bot-airline-logos/ey-f01f2a97.png\",\"F3\":\"https://media.x.ai/v1/custom/grok-bot-airline-logos/f3-63873dc6.png\",\"F8\":\"https://media.x.ai/v1/custom/grok-bot-airline-logos/f8-506dde4f.png\",\"F9\":\"https://media.x.ai/v1/custom/grok-bot-airline-logos/f9-7e33c9db.png\",\"FA\":\"https://media.x.ai/v1/custom/grok-bot-airline-logos/fa-966c5ae1.png\",\"FB\":\"https://media.x.ai/v1/custom/grok-bot-airline-logos/fb-544a3185.png\",\"FD\":\"https://media.x.ai/v1/custom/grok-bot-airline-logos/fd-a1071ee5.png\",\"FI\":\"https://media.x.ai/v1/custom/grok-bot-airline-logos/fi-5ad47de1.png\",\"FJ\":\"https://media.x.ai/v1/custom/grok-bot-airline-logos/fj-d3a15ff5.png\",\"FR\":\"https://media.x.ai/v1/custom/grok-bot-airline-logos/fr-ae28ba06.png\",\"FZ\":\"https://media.x.ai/v1/custom/grok-bot-airline-logos/fz-d4c03db4.png\",\"G3\":\"https://media.x.ai/v1/custom/grok-bot-airline-logos/g3-ef4039ca.png\",\"G4\":\"https://media.x.ai/v1/custom/grok-bot-airline-logos/g4-d79907da.png\",\"G9\":\"https://media.x.ai/v1/custom/grok-bot-airline-logos/g9-7a1b38ad.png\",\"GA\":\"https://media.x.ai/v1/custom/grok-bot-airline-logos/ga-ba694762.png\",\"GF\":\"https://media.x.ai/v1/custom/grok-bot-airline-logos/gf-24681c5e.png\",\"GK\":\"https://media.x.ai/v1/custom/grok-bot-airline-logos/gk-0b4c1fc5.png\",\"H2\":\"https://media.x.ai/v1/custom/grok-bot-airline-logos/h2-e756d662.png\",\"HA\":\"https://media.x.ai/v1/custom/grok-bot-airline-logos/ha-4efe16b9.png\",\"HO\":\"https://media.x.ai/v1/custom/grok-bot-airline-logos/ho-2e9972ef.png\",\"HU\":\"https://media.x.ai/v1/custom/grok-bot-airline-logos/hu-dc331902.png\",\"HV\":\"https://media.x.ai/v1/custom/grok-bot-airline-logos/hv-6609b1e2.png\",\"HX\":\"https://media.x.ai/v1/custom/grok-bot-airline-logos/hx-95fa7756.png\",\"HY\":\"https://media.x.ai/v1/custom/grok-bot-airline-logos/hy-cecee38b.png\",\"I2\":\"https://media.x.ai/v1/custom/grok-bot-airline-logos/i2-9e157e55.png\",\"IB\":\"https://media.x.ai/v1/custom/grok-bot-airline-logos/ib-a6f53f61.png\",\"IT\":\"https://media.x.ai/v1/custom/grok-bot-airline-logos/it-02b9bc2e.png\",\"IX\":\"https://media.x.ai/v1/custom/grok-bot-airline-logos/ix-6ca7acfa.png\",\"J2\":\"https://media.x.ai/v1/custom/grok-bot-airline-logos/j2-9e423ee8.png\",\"J9\":\"https://media.x.ai/v1/custom/grok-bot-airline-logos/j9-9344f09d.png\",\"JJ\":\"https://media.x.ai/v1/custom/grok-bot-airline-logos/jj-700950c3.png\",\"JL\":\"https://media.x.ai/v1/custom/grok-bot-airline-logos/jl-ff8abcd1.png\",\"JQ\":\"https://media.x.ai/v1/custom/grok-bot-airline-logos/jq-7f21060a.png\",\"JT\":\"https://media.x.ai/v1/custom/grok-bot-airline-logos/jt-e995b764.png\",\"JU\":\"https://media.x.ai/v1/custom/grok-bot-airline-logos/ju-3dbdda20.png\",\"JX\":\"https://media.x.ai/v1/custom/grok-bot-airline-logos/jx-6e1bf10b.png\",\"KC\":\"https://media.x.ai/v1/custom/grok-bot-airline-logos/kc-ca831936.png\",\"KE\":\"https://media.x.ai/v1/custom/grok-bot-airline-logos/ke-61c8e5d2.png\",\"KL\":\"https://media.x.ai/v1/custom/grok-bot-airline-logos/kl-70f45b84.png\",\"KQ\":\"https://media.x.ai/v1/custom/grok-bot-airline-logos/kq-bb79851b.png\",\"KU\":\"https://media.x.ai/v1/custom/grok-bot-airline-logos/ku-47215206.png\",\"KX\":\"https://media.x.ai/v1/custom/grok-bot-airline-logos/kx-64b9d9a3.png\",\"LA\":\"https://media.x.ai/v1/custom/grok-bot-airline-logos/la-7fb88f43.png\",\"LG\":\"https://media.x.ai/v1/custom/grok-bot-airline-logos/lg-1b363b9d.png\",\"LH\":\"https://media.x.ai/v1/custom/grok-bot-airline-logos/lh-a358834e.png\",\"LJ\":\"https://media.x.ai/v1/custom/grok-bot-airline-logos/lj-4c155bcd.png\",\"LO\":\"https://media.x.ai/v1/custom/grok-bot-airline-logos/lo-1b0eb7c9.png\",\"LP\":\"https://media.x.ai/v1/custom/grok-bot-airline-logos/lp-a0ed0374.png\",\"LS\":\"https://media.x.ai/v1/custom/grok-bot-airline-logos/ls-7194485a.png\",\"LX\":\"https://media.x.ai/v1/custom/grok-bot-airline-logos/lx-30c4bb4b.png\",\"LY\":\"https://media.x.ai/v1/custom/grok-bot-airline-logos/ly-b5ee7df0.png\",\"ME\":\"https://media.x.ai/v1/custom/grok-bot-airline-logos/me-826b159d.png\",\"MF\":\"https://media.x.ai/v1/custom/grok-bot-airline-logos/mf-c542727c.png\",\"MH\":\"https://media.x.ai/v1/custom/grok-bot-airline-logos/mh-39912d21.png\",\"MK\":\"https://media.x.ai/v1/custom/grok-bot-airline-logos/mk-25375293.png\",\"MS\":\"https://media.x.ai/v1/custom/grok-bot-airline-logos/ms-836c8d64.png\",\"MU\":\"https://media.x.ai/v1/custom/grok-bot-airline-logos/mu-6188de48.png\",\"MX\":\"https://media.x.ai/v1/custom/grok-bot-airline-logos/mx-22d16068.png\",\"NH\":\"https://media.x.ai/v1/custom/grok-bot-airline-logos/nh-c407b507.png\",\"NK\":\"https://media.x.ai/v1/custom/grok-bot-airline-logos/nk-8dd1d691.png\",\"NX\":\"https://media.x.ai/v1/custom/grok-bot-airline-logos/nx-f252fedb.png\",\"NZ\":\"https://media.x.ai/v1/custom/grok-bot-airline-logos/nz-ef606977.png\",\"OS\":\"https://media.x.ai/v1/custom/grok-bot-airline-logos/os-b1bb36e9.png\",\"OU\":\"https://media.x.ai/v1/custom/grok-bot-airline-logos/ou-e250cead.png\",\"OV\":\"https://media.x.ai/v1/custom/grok-bot-airline-logos/ov-0b627e16.png\",\"OZ\":\"https://media.x.ai/v1/custom/grok-bot-airline-logos/oz-4f0e2430.png\",\"P5\":\"https://media.x.ai/v1/custom/grok-bot-airline-logos/p5-5e50cd92.png\",\"PC\":\"https://media.x.ai/v1/custom/grok-bot-airline-logos/pc-eb5b2580.png\",\"PD\":\"https://media.x.ai/v1/custom/grok-bot-airline-logos/pd-a664bc9e.png\",\"PG\":\"https://media.x.ai/v1/custom/grok-bot-airline-logos/pg-a685cd15.png\",\"PK\":\"https://media.x.ai/v1/custom/grok-bot-airline-logos/pk-f7b7ab55.png\",\"PR\":\"https://media.x.ai/v1/custom/grok-bot-airline-logos/pr-fb67a16a.png\",\"PX\":\"https://media.x.ai/v1/custom/grok-bot-airline-logos/px-ea5810f4.png\",\"QF\":\"https://media.x.ai/v1/custom/grok-bot-airline-logos/qf-e5d65db5.png\",\"QG\":\"https://media.x.ai/v1/custom/grok-bot-airline-logos/qg-e991e4eb.png\",\"QP\":\"https://media.x.ai/v1/custom/grok-bot-airline-logos/qp-74a1e008.png\",\"QR\":\"https://media.x.ai/v1/custom/grok-bot-airline-logos/qr-54907ca4.png\",\"QZ\":\"https://media.x.ai/v1/custom/grok-bot-airline-logos/qz-be9f816a.png\",\"RJ\":\"https://media.x.ai/v1/custom/grok-bot-airline-logos/rj-cd46455b.png\",\"RO\":\"https://media.x.ai/v1/custom/grok-bot-airline-logos/ro-f6cdce95.png\",\"RS\":\"https://media.x.ai/v1/custom/grok-bot-airline-logos/rs-a9654055.png\",\"SA\":\"https://media.x.ai/v1/custom/grok-bot-airline-logos/sa-6f177373.png\",\"SK\":\"https://media.x.ai/v1/custom/grok-bot-airline-logos/sk-2be7946c.png\",\"SL\":\"https://media.x.ai/v1/custom/grok-bot-airline-logos/sl-02c6cf64.png\",\"SN\":\"https://media.x.ai/v1/custom/grok-bot-airline-logos/sn-505db6b9.png\",\"SQ\":\"https://media.x.ai/v1/custom/grok-bot-airline-logos/sq-76fa2c24.png\",\"SV\":\"https://media.x.ai/v1/custom/grok-bot-airline-logos/sv-356d87e4.png\",\"SY\":\"https://media.x.ai/v1/custom/grok-bot-airline-logos/sy-e49bb207.png\",\"TG\":\"https://media.x.ai/v1/custom/grok-bot-airline-logos/tg-4cbe8b06.png\",\"TK\":\"https://media.x.ai/v1/custom/grok-bot-airline-logos/tk-e006f0e7.png\",\"TN\":\"https://media.x.ai/v1/custom/grok-bot-airline-logos/tn-b876e416.png\",\"TO\":\"https://media.x.ai/v1/custom/grok-bot-airline-logos/to-bb799dba.png\",\"TP\":\"https://media.x.ai/v1/custom/grok-bot-airline-logos/tp-ab279b72.png\",\"TR\":\"https://media.x.ai/v1/custom/grok-bot-airline-logos/tr-14a2ef04.png\",\"TS\":\"https://media.x.ai/v1/custom/grok-bot-airline-logos/ts-6a1a23d9.png\",\"TU\":\"https://media.x.ai/v1/custom/grok-bot-airline-logos/tu-8b5d769e.png\",\"U2\":\"https://media.x.ai/v1/custom/grok-bot-airline-logos/u2-670c6f3e.png\",\"UA\":\"https://media.x.ai/v1/custom/grok-bot-airline-logos/ua-8a867e54.png\",\"UL\":\"https://media.x.ai/v1/custom/grok-bot-airline-logos/ul-e3e36300.png\",\"UO\":\"https://media.x.ai/v1/custom/grok-bot-airline-logos/uo-25242010.png\",\"UP\":\"https://media.x.ai/v1/custom/grok-bot-airline-logos/up-2f450d24.png\",\"UX\":\"https://media.x.ai/v1/custom/grok-bot-airline-logos/ux-84a35954.png\",\"V7\":\"https://media.x.ai/v1/custom/grok-bot-airline-logos/v7-7871e9dc.png\",\"VA\":\"https://media.x.ai/v1/custom/grok-bot-airline-logos/va-cc3f0df5.png\",\"VB\":\"https://media.x.ai/v1/custom/grok-bot-airline-logos/vb-2b83ee88.png\",\"VF\":\"https://media.x.ai/v1/custom/grok-bot-airline-logos/vf-104a98af.png\",\"VJ\":\"https://media.x.ai/v1/custom/grok-bot-airline-logos/vj-15b4432d.png\",\"VN\":\"https://media.x.ai/v1/custom/grok-bot-airline-logos/vn-483814c9.png\",\"VS\":\"https://media.x.ai/v1/custom/grok-bot-airline-logos/vs-3a069f86.png\",\"VY\":\"https://media.x.ai/v1/custom/grok-bot-airline-logos/vy-8f6f4b3c.png\",\"VZ\":\"https://media.x.ai/v1/custom/grok-bot-airline-logos/vz-93dfe7c1.png\",\"W4\":\"https://media.x.ai/v1/custom/grok-bot-airline-logos/w4-63874eb3.png\",\"W6\":\"https://media.x.ai/v1/custom/grok-bot-airline-logos/w6-dd753992.png\",\"WB\":\"https://media.x.ai/v1/custom/grok-bot-airline-logos/wb-38aea7a9.png\",\"WF\":\"https://media.x.ai/v1/custom/grok-bot-airline-logos/wf-7d22d906.png\",\"WN\":\"https://media.x.ai/v1/custom/grok-bot-airline-logos/wn-020c5455.png\",\"WS\":\"https://media.x.ai/v1/custom/grok-bot-airline-logos/ws-c378139c.png\",\"WY\":\"https://media.x.ai/v1/custom/grok-bot-airline-logos/wy-703df7ff.png\",\"XL\":\"https://media.x.ai/v1/custom/grok-bot-airline-logos/xl-c928c18e.png\",\"XP\":\"https://media.x.ai/v1/custom/grok-bot-airline-logos/xp-5ed0f418.png\",\"XQ\":\"https://media.x.ai/v1/custom/grok-bot-airline-logos/xq-c6a37b04.png\",\"XY\":\"https://media.x.ai/v1/custom/grok-bot-airline-logos/xy-0f1aa93f.png\",\"Y4\":\"https://media.x.ai/v1/custom/grok-bot-airline-logos/y4-b3bf8224.png\",\"Z2\":\"https://media.x.ai/v1/custom/grok-bot-airline-logos/z2-5c8911d2.png\",\"ZE\":\"https://media.x.ai/v1/custom/grok-bot-airline-logos/ze-6dee3ba7.png\",\"ZG\":\"https://media.x.ai/v1/custom/grok-bot-airline-logos/zg-3aa11964.png\",\"ZH\":\"https://media.x.ai/v1/custom/grok-bot-airline-logos/zh-2d6eab6c.png\",\"ZL\":\"https://media.x.ai/v1/custom/grok-bot-airline-logos/zl-e9ad4f1a.png\"}"
@@ -2255,10 +2252,16 @@
             "grok_bot_mcp_apps_enabled": {
                 "value": true
             },
+            "grok_bot_message_url_cards_enabled": {
+                "value": false
+            },
             "grok_bot_onboarding_fast_open_enabled": {
                 "value": false
             },
             "grok_bot_onboarding_show_all_enabled": {
+                "value": false
+            },
+            "grok_bot_pages_2_0_disabled": {
                 "value": false
             },
             "grok_bot_phone_tools_disabled": {
@@ -2494,6 +2497,9 @@
             "grok_ios_credit_top_up_unify_flow_enabled": {
                 "value": false
             },
+            "grok_ios_credit_top_up_web_fallback_disabled": {
+                "value": false
+            },
             "grok_ios_credit_top_up_web_storefronts": {
                 "value": []
             },
@@ -2620,6 +2626,9 @@
             "grok_ios_grok_bot_sidebar_app_store_url": {
                 "value": ""
             },
+            "grok_ios_grok_bot_sidebar_badge_version": {
+                "value": 4.0
+            },
             "grok_ios_grok_bot_sidebar_deeplink_url": {
                 "value": ""
             },
@@ -2630,7 +2639,7 @@
                 "value": 0.0
             },
             "grok_ios_grok_bot_sidebar_target_app": {
-                "value": "grok_bot"
+                "value": "xchat"
             },
             "grok_ios_grok_bot_tab_icon_app_store_url": {
                 "value": ""
@@ -3655,6 +3664,9 @@
             "ios_ambient_notification_center_throttle_threshold": {
                 "value": 3.0
             },
+            "ios_app_icon_badge_kept_until_counts_refresh_enabled": {
+                "value": false
+            },
             "ios_app_store_links_in_app_sheet_enabled": {
                 "value": true
             },
@@ -3736,6 +3748,9 @@
             "ios_captions_voice_enabled": {
                 "value": true
             },
+            "ios_cashtags_redesigned_trade_chin_enabled": {
+                "value": true
+            },
             "ios_castle_publishable_key": {
                 "value": "pk_AvRa79bHyJSYSQHnRpcVtzyxetSvFerx"
             },
@@ -3800,7 +3815,7 @@
                 "value": "disabled"
             },
             "ios_client_performance_defer_dash_host_load_enabled": {
-                "value": false
+                "value": true
             },
             "ios_client_performance_defer_notifications_load_until_view_will_appear_enabled": {
                 "value": false
@@ -3827,7 +3842,7 @@
                 "value": true
             },
             "ios_client_performance_feature_switch_refresh_limit_enabled": {
-                "value": false
+                "value": true
             },
             "ios_client_performance_filter_no_actual_canonical_status_change_notifications_enabled": {
                 "value": true
@@ -3854,22 +3869,22 @@
                 "value": true
             },
             "ios_client_performance_image_memory_cache_entry_keeps_no_decoded_image_enabled": {
-                "value": false
+                "value": true
             },
             "ios_client_performance_immersive_backdrop_low_resolution_enabled": {
                 "value": true
             },
             "ios_client_performance_immersive_playback_progress_only_pass_enabled": {
-                "value": false
+                "value": true
             },
             "ios_client_performance_immersive_playback_report_updates_on_change_enabled": {
-                "value": false
+                "value": true
             },
             "ios_client_performance_immersive_replies_controls_update_only_when_open_enabled": {
-                "value": false
+                "value": true
             },
             "ios_client_performance_inline_video_lazy_chrome_enabled": {
-                "value": false
+                "value": true
             },
             "ios_client_performance_launch_finish_block_first_enabled": {
                 "value": "disabled"
@@ -3902,7 +3917,7 @@
                 "value": 5.0
             },
             "ios_client_performance_post_view_skips_unchanged_layout_enabled": {
-                "value": false
+                "value": true
             },
             "ios_client_performance_post_writes_background_task_cut_enabled": {
                 "value": false
@@ -3968,7 +3983,7 @@
                 "value": false
             },
             "ios_client_performance_skip_unrequested_location_start_enabled": {
-                "value": false
+                "value": true
             },
             "ios_client_performance_small_main_thread_waits_cut_enabled": {
                 "value": false
@@ -4321,6 +4336,9 @@
             "ios_home_timeline_for_you_rewrite_loading_mechanism": {
                 "value": ""
             },
+            "ios_home_timeline_for_you_rewrite_loading_mechanism_launch_animation_enabled": {
+                "value": false
+            },
             "ios_home_timeline_for_you_rewrite_new_posts_above_pill_after_launch_skips_interval_enabled": {
                 "value": false
             },
@@ -4480,6 +4498,9 @@
             "ios_home_timeline_refresh_fade_enabled": {
                 "value": false
             },
+            "ios_home_timeline_row_height_refinement_keeps_visible_rows_enabled": {
+                "value": false
+            },
             "ios_home_timeline_scroll_back_enabled": {
                 "value": false
             },
@@ -4522,11 +4543,20 @@
             "ios_immersive_menu_author_row_opens_profile_enabled": {
                 "value": true
             },
+            "ios_immersive_photo_text_selection_enabled": {
+                "value": false
+            },
+            "ios_immersive_photo_text_translation_enabled": {
+                "value": false
+            },
             "ios_immersive_post_playlist_enabled": {
                 "value": true
             },
             "ios_immersive_session_restore_enabled": {
                 "value": true
+            },
+            "ios_immersive_session_restore_floating_button_enabled": {
+                "value": false
             },
             "ios_immersive_session_restore_window_seconds": {
                 "value": 10.0
@@ -4686,7 +4716,7 @@
                 "value": false
             },
             "ios_liquid_glass_tab_bar_highlights_setting_enabled": {
-                "value": false
+                "value": true
             },
             "ios_liquid_glass_tab_bar_no_highlights_enabled": {
                 "value": true
@@ -4698,6 +4728,9 @@
                 "value": true
             },
             "ios_live_video_bframes_disabled": {
+                "value": false
+            },
+            "ios_live_video_captions_notice_once_enabled": {
                 "value": false
             },
             "ios_live_video_cohosting_enabled": {
@@ -4834,8 +4867,23 @@
             "ios_notifications_blue_verified_tab_index": {
                 "value": 1.0
             },
+            "ios_notifications_extension_collapse_same_author_enabled": {
+                "value": false
+            },
+            "ios_notifications_extension_image_load_timing_enabled": {
+                "value": false
+            },
+            "ios_notifications_extension_image_wait_limit_enabled": {
+                "value": false
+            },
+            "ios_notifications_extension_image_wait_limit_seconds": {
+                "value": 3.0
+            },
             "ios_notifications_ntab_super_followers_tab_enabled": {
                 "value": true
+            },
+            "ios_notifications_push_repermission_prompt_enabled": {
+                "value": false
             },
             "ios_notifications_replies_mentions_device_follow_enabled": {
                 "value": false
@@ -4845,6 +4893,9 @@
             },
             "ios_ntab_legacy_voice_room_card_view_enabled": {
                 "value": true
+            },
+            "ios_ntab_title_measured_at_drawn_width_enabled": {
+                "value": false
             },
             "ios_ntab_urt_app_did_become_active_throttle_rate": {
                 "value": 10.0
@@ -4859,7 +4910,7 @@
                 "value": 60.0
             },
             "ios_onboarding_funnel_sensitive_content_prompt_enabled": {
-                "value": false
+                "value": true
             },
             "ios_performance_battery_drain_scribe_enabled": {
                 "value": true
@@ -5050,6 +5101,9 @@
             "ios_profile_work_experience_enabled": {
                 "value": true
             },
+            "ios_profile_work_experience_open_to_all_enabled": {
+                "value": false
+            },
             "ios_push_favorite_action_opens_post_enabled": {
                 "value": true
             },
@@ -5078,6 +5132,9 @@
                 "value": false
             },
             "ios_rest_to_graphql_mute_user_enabled": {
+                "value": false
+            },
+            "ios_scribe_action_events_on_success_disabled": {
                 "value": false
             },
             "ios_scribe_compact_persistence_enabled": {
@@ -5243,7 +5300,7 @@
                 "value": true
             },
             "ios_show_inline_actions_show_view_count_top_right_enabled": {
-                "value": true
+                "value": false
             },
             "ios_show_inline_actions_timeline_settings_enabled": {
                 "value": true
@@ -5372,7 +5429,7 @@
                 "value": 1800.0
             },
             "ios_tav_engaged_video_raised_quality_enabled": {
-                "value": false
+                "value": true
             },
             "ios_tav_error_log_max_reported_events": {
                 "value": 20.0
@@ -5382,6 +5439,9 @@
             },
             "ios_tav_error_retry_treat_resource_unavailable_as_network_error": {
                 "value": true
+            },
+            "ios_tav_force_av_sample_buffer_display_layer_enabled": {
+                "value": false
             },
             "ios_tav_force_avrkit_enabled": {
                 "value": false
@@ -5482,6 +5542,9 @@
             "ios_tav_quality_view_threshold": {
                 "value": 10.0
             },
+            "ios_tav_recently_played_player_limit": {
+                "value": 0.0
+            },
             "ios_tav_release_precached_videos_on_tab_switch_enabled": {
                 "value": false
             },
@@ -5494,20 +5557,17 @@
             "ios_tav_send_cmcd_enabled": {
                 "value": false
             },
+            "ios_tav_start_bitrate_cap_immersive_enabled": {
+                "value": false
+            },
+            "ios_tav_start_bitrate_cap_inline_enabled": {
+                "value": false
+            },
             "ios_tav_starts_on_first_eligible_variant_enabled": {
                 "value": true
             },
             "ios_tav_unpositioned_captions_pin_to_bottom_enabled": {
                 "value": true
-            },
-            "ios_tav_video_feature_upsell_duration_sec": {
-                "value": 15.0
-            },
-            "ios_tav_video_feature_upsell_fatigue_timeout_sec": {
-                "value": 1209600.0
-            },
-            "ios_tav_video_feature_upsell_ignore_timeout_sec": {
-                "value": 1800.0
             },
             "ios_tav_video_prefer_mp4_over_hls_threshold": {
                 "value": 0.0
@@ -5517,6 +5577,9 @@
             },
             "ios_tav_video_prefetch_videos_kept_in_cache": {
                 "value": 1.0
+            },
+            "ios_tav_video_upscaling_toggle_enabled": {
+                "value": false
             },
             "ios_tavui_inline_video_kept_across_cell_reload_enabled": {
                 "value": false
@@ -5564,6 +5627,12 @@
                 "value": true
             },
             "ios_timeline_avatar_presence_request_while_scrolling_enabled": {
+                "value": false
+            },
+            "ios_timeline_dynamic_content_update_reloads_other_rows_of_post_enabled": {
+                "value": false
+            },
+            "ios_timeline_grok_auto_translation_rebinds_bound_status_body_enabled": {
                 "value": false
             },
             "ios_timeline_rich_text_media_tweet_bugfix_enabled": {
@@ -5735,10 +5804,13 @@
                 "value": true
             },
             "ios_ui_avatar_network_image_fade_enabled": {
-                "value": true
+                "value": false
             },
             "ios_ui_button_bar_trailing_inset_fix_enabled": {
                 "value": true
+            },
+            "ios_ui_cell_layouts_kept_when_only_non_layout_traits_changed_enabled": {
+                "value": false
             },
             "ios_ui_defer_background_appearance_changes_enabled": {
                 "value": true
@@ -5765,7 +5837,7 @@
                 "value": true
             },
             "ios_ui_inline_actions_grok_replaces_view_count_enabled": {
-                "value": false
+                "value": true
             },
             "ios_ui_inline_actions_tip_enabled": {
                 "value": true
@@ -5842,11 +5914,17 @@
             "ios_ui_neutral_gray_palette_enabled": {
                 "value": false
             },
-            "ios_ui_notifications_facepile_animation_enabled": {
+            "ios_ui_notifications_change_animation_enabled": {
                 "value": false
+            },
+            "ios_ui_notifications_facepile_animation_enabled": {
+                "value": true
             },
             "ios_ui_notifications_unread_highlight_fade_duration_ms": {
                 "value": 500.0
+            },
+            "ios_ui_notifications_unread_on_every_tab_enabled": {
+                "value": true
             },
             "ios_ui_promoted_tweet_custom_max_text_lines": {
                 "value": 0.0
@@ -6087,6 +6165,9 @@
             },
             "ios_webkit_cache_ttl_seconds": {
                 "value": 86400.0
+            },
+            "ios_xchat_conversation_notifications_ask_enabled": {
+                "value": false
             },
             "japan_holidays_is_labor_thanks_giving_day": {
                 "value": false
@@ -6488,9 +6569,6 @@
             "media_poll_shuffle_poll_choices": {
                 "value": true
             },
-            "media_tab_free_native_pip": {
-                "value": true
-            },
             "media_tab_immersive_background_audio_min_duration_seconds": {
                 "value": 180.0
             },
@@ -6704,6 +6782,16 @@
             "media_upload_video_editor_v2_enabled": {
                 "value": false
             },
+            "media_upload_video_editor_v2_music_chips": {
+                "value": [
+                    "for_you",
+                    "trending",
+                    "mood",
+                    "genre",
+                    "curated",
+                    "saved"
+                ]
+            },
             "media_upload_video_quality_selector_for_all_qualities_enabled": {
                 "value": true
             },
@@ -6802,9 +6890,6 @@
                 "value": false
             },
             "newscamera_video_recorder_library_picker_enabled": {
-                "value": false
-            },
-            "newscamera_xds_chrome_enabled": {
                 "value": true
             },
             "ntab_graphql_badge_count_enabled": {
@@ -11335,6 +11420,9 @@
             "payments_assets_currency_icon_variant": {
                 "value": ""
             },
+            "payments_auth_onboarding_tutorial_with_jwt_enabled": {
+                "value": false
+            },
             "payments_auth_token_with_jwt_enabled": {
                 "value": false
             },
@@ -11732,6 +11820,12 @@
                 "value": 32768.0
             },
             "poll_swift_migration_polling_card_enabled": {
+                "value": false
+            },
+            "post_about_caret_funnel_scribes_enabled": {
+                "value": false
+            },
+            "post_about_glyph_enabled": {
                 "value": false
             },
             "post_about_grok_features_enabled": {
@@ -12203,6 +12297,9 @@
             },
             "spaces_dtx_opus_dtx_enabled": {
                 "value": false
+            },
+            "spaces_ice_restart_debounce_enabled": {
+                "value": true
             },
             "spaces_incognito_consumption_default": {
                 "value": false
@@ -12750,6 +12847,9 @@
             "unified_cards_app_store_download_bar_enabled": {
                 "value": false
             },
+            "unified_cards_carousel_rounded_free_scroll_enabled": {
+                "value": false
+            },
             "unified_cards_chrome_vanity_title_label_enabled": {
                 "value": true
             },
@@ -12953,6 +13053,15 @@
             "unified_cards_scribe_signals_visibility": {
                 "value": true
             },
+            "unified_cards_single_video_limit_width_for_low_aspect_ratio": {
+                "value": 0.0
+            },
+            "unified_cards_single_video_limit_width_standard_ratio": {
+                "value": 0.0
+            },
+            "unified_cards_single_video_limit_width_tweet_detail_ratio": {
+                "value": 0.0
+            },
             "unified_cards_swipeable_media_component_should_round_bottom_corners": {
                 "value": true
             },
@@ -12963,6 +13072,9 @@
                 "value": true
             },
             "unified_cards_vanity_url_ignore_force_legacy": {
+                "value": false
+            },
+            "unified_cards_vanity_url_override_cards_enabled": {
                 "value": false
             },
             "unified_cards_vanity_url_supported_types": {
@@ -12979,6 +13091,14 @@
             },
             "unified_cards_video_expand_enabled": {
                 "value": false
+            },
+            "unified_cards_video_expand_website_sheet_enabled": {
+                "value": false
+            },
+            "unified_cards_video_expand_website_sheet_excluded_domains": {
+                "value": [
+                    "x.com"
+                ]
             },
             "unified_cards_video_start_on_tap_enabled": {
                 "value": true
@@ -13073,7 +13193,7 @@
                 "value": true
             },
             "video_clipping_immersive_clip_button_enabled": {
-                "value": true
+                "value": false
             },
             "video_clipping_immersive_playback_variant": {
                 "value": "clip_only"
@@ -13154,7 +13274,7 @@
                 "value": false
             },
             "voice_rooms_graphql_endpoint_enabled": {
-                "value": false
+                "value": true
             },
             "voice_rooms_lockdown_enabled": {
                 "value": false
@@ -13391,6 +13511,7 @@
                 "value": [
                     "mlb",
                     "nba",
+                    "ncaafb",
                     "nfl",
                     "nhl"
                 ]
@@ -13404,7 +13525,16 @@
             "x_sports_game_chat_team_pick_disabled_leagues": {
                 "value": []
             },
+            "x_sports_game_expandable_hero_auto_open_enabled": {
+                "value": false
+            },
+            "x_sports_game_expandable_hero_enabled": {
+                "value": false
+            },
             "x_sports_game_feed_default_latest_enabled": {
+                "value": false
+            },
+            "x_sports_game_hero_highlights_carousel_enabled": {
                 "value": false
             },
             "x_sports_game_odds_page_leagues": {
@@ -13515,13 +13645,7 @@
             "xcall_active_on_downlink_enabled": {
                 "value": true
             },
-            "xcall_batch_fresh_session_on_transport_failure": {
-                "value": true
-            },
             "xcall_batch_new_session_per_call_enabled": {
-                "value": true
-            },
-            "xcall_batch_recover_media_enabled": {
                 "value": true
             },
             "xcall_batch_warmup_timeout_ms": {
@@ -13641,9 +13765,6 @@
             "xcall_sfu_cellular_hold_ms": {
                 "value": 60000.0
             },
-            "xcall_sfu_fast_connect_enabled": {
-                "value": false
-            },
             "xcall_sfu_fast_ice_backup_pair_ping_interval_ms": {
                 "value": 5000.0
             },
@@ -13658,9 +13779,6 @@
             },
             "xcall_sfu_ice_disconnected_confirm_ms": {
                 "value": 1000.0
-            },
-            "xcall_sfu_ice_restart_enabled": {
-                "value": true
             },
             "xcall_sfu_leave_session_id_enabled": {
                 "value": false
@@ -13689,9 +13807,6 @@
             "xcall_sfu_nw_path_monitor_enabled": {
                 "value": true
             },
-            "xcall_sfu_poll_fresh_connection_on_retry": {
-                "value": true
-            },
             "xcall_sfu_poll_idle_timeout_ms": {
                 "value": 15000.0
             },
@@ -13703,9 +13818,6 @@
             },
             "xcall_sfu_radio_rebind_disabled": {
                 "value": false
-            },
-            "xcall_sfu_rebuild_intent_enabled": {
-                "value": true
             },
             "xcall_sfu_ring_status_enabled": {
                 "value": true
@@ -13750,7 +13862,7 @@
                 "value": false
             },
             "xchat_auto_rotate_on_recipient_key_changed": {
-                "value": false
+                "value": true
             },
             "xchat_autoplay_video_enabled": {
                 "value": true
@@ -13791,6 +13903,9 @@
             "xchat_conversation_event_limit": {
                 "value": 200.0
             },
+            "xchat_create_conversation_xds_enabled": {
+                "value": false
+            },
             "xchat_dm_media_streaming_upload_enabled": {
                 "value": false
             },
@@ -13798,12 +13913,6 @@
                 "value": "2055075687429046272"
             },
             "xchat_email_inbox_enabled": {
-                "value": false
-            },
-            "xchat_enable_default_disappearing_messages_setting": {
-                "value": false
-            },
-            "xchat_enable_default_screenshot_blocking_setting": {
                 "value": false
             },
             "xchat_enable_numbers_generation": {
@@ -13840,10 +13949,10 @@
                 "value": false
             },
             "xchat_grok_bots_connectors": {
-                "value": false
+                "value": true
             },
             "xchat_grok_bots_native_x_connector": {
-                "value": false
+                "value": true
             },
             "xchat_grok_bots_push_prefetch": {
                 "value": true
@@ -13858,6 +13967,9 @@
                 "value": 50.0
             },
             "xchat_group_seen_counts_enabled": {
+                "value": false
+            },
+            "xchat_inbox_avatar_live_ring_enabled": {
                 "value": false
             },
             "xchat_inbox_conversation_event_limit": {
@@ -13971,6 +14083,9 @@
             "xchat_message_selection_enabled": {
                 "value": false
             },
+            "xchat_message_url_display_max_length": {
+                "value": 0.0
+            },
             "xchat_notification_attachment_decrypt_chunk_size_bytes": {
                 "value": 66624.0
             },
@@ -13986,17 +14101,11 @@
             "xchat_phone_invite_enabled": {
                 "value": false
             },
-            "xchat_plaintext_grok_enabled": {
-                "value": false
-            },
-            "xchat_plaintext_grok_minimum_tier": {
-                "value": "PremiumPlus"
-            },
             "xchat_post_shared_inline_video_enabled": {
                 "value": false
             },
             "xchat_read_receipts_setting_enabled": {
-                "value": false
+                "value": true
             },
             "xchat_realm_migration_local_key_fallback_enabled": {
                 "value": false
@@ -14028,6 +14137,9 @@
             "xchat_send_signature_protocol_version": {
                 "value": 7.0
             },
+            "xchat_share_sheet_link_partner_percent": {
+                "value": 0.0
+            },
             "xchat_signature_required_after_seq_num_str": {
                 "value": "9223372036854775806"
             },
@@ -14035,6 +14147,9 @@
                 "value": false
             },
             "xchat_third_party_app_keys_enabled": {
+                "value": true
+            },
+            "xchat_thread_overlay_enabled": {
                 "value": false
             },
             "xchat_unified_typeahead_enabled": {
@@ -14050,6 +14165,9 @@
                 "value": false
             },
             "xchat_voice_messages_transcription_enabled": {
+                "value": false
+            },
+            "xchat_xds_conversation_details_enabled": {
                 "value": false
             },
             "xlinks_identity_refresh_enabled": {
@@ -14102,9 +14220,5 @@
     },
     "embedded_experiments": [],
     "requires_restart": [],
-    "supports_accessibility": [],
-    "versions": {
-        "feature_switches": "b09334b32c770599c6209fb10f2fddaef48dda0c",
-        "experiments": "b09334b32c770599c6209fb10f2fddaef48dda0c"
-    }
+    "supports_accessibility": []
 }
