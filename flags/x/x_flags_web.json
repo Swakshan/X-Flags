@@ -1,5 +1,5 @@
 {
-    "feature_set_token": "957e280d2efa232b6498f2badcf323046bacab5f",
+    "feature_set_token": "65a633cb84e19576c47a1eaa79ca9e99dc7c8492",
     "debug": {},
     "config": {
         "2fa_temporary_password_enabled": {
@@ -579,6 +579,9 @@
         },
         "composer_max_media_quote_overflow_count_enabled": {
             "value": true
+        },
+        "composer_ncii_attestation_enabled": {
+            "value": false
         },
         "content_disclosure_ai_generated_c2pa_detection_enabled": {
             "value": true
@@ -1275,7 +1278,7 @@
             "value": true
         },
         "payments_web_advanced": {
-            "value": false
+            "value": true
         },
         "people_search_interests_filter_enabled": {
             "value": false
@@ -4726,6 +4729,12 @@
         },
         "xchat_creator_group_syncing_enabled": {
             "value": true
+        },
+        "xchat_dm_media_upload_parallelism_good": {
+            "value": 3
+        },
+        "xchat_dm_media_upload_parallelism_great": {
+            "value": 5
         },
         "xchat_dm_media_upload_workmanager_enabled": {
             "value": false
