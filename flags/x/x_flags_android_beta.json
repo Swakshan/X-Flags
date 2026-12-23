@@ -1,6 +1,6 @@
 {
     "default": {
-        "feature_set_token": "eda2caa056afcfea7586d2640af2c2b54a2c8603",
+        "feature_set_token": "65bda8b5e14e0843780b8b6467c63fa71aefc429",
         "config": {
             "account_country_setting_countries_whitelist": {
                 "value": [
@@ -244,6 +244,9 @@
                     "zw"
                 ]
             },
+            "account_live_verification_check_camera_preflight_enabled": {
+                "value": false
+            },
             "account_live_verification_check_pool_id": {
                 "value": "us-east-1:26f1ce13-b2b9-4162-b41d-7e43f93fc071"
             },
@@ -269,9 +272,6 @@
                 "value": "off"
             },
             "android_ad_formats_xlite_ad_from_domain_label_enabled": {
-                "value": false
-            },
-            "android_ad_formats_xlite_ad_spacing_simple_rules_enabled": {
                 "value": false
             },
             "android_ad_formats_xlite_app_card_deep_link_enabled": {
@@ -302,9 +302,6 @@
                 "value": true
             },
             "android_ad_formats_xlite_video_session_at_playthrough_end_enabled": {
-                "value": false
-            },
-            "android_ad_formats_xlite_website_click_opens_default_browser_enabled": {
                 "value": false
             },
             "android_anr_reporting_timeout_ms": {
@@ -352,6 +349,9 @@
             "android_broadcast_vertical_chrome_enabled": {
                 "value": false
             },
+            "android_cashtags_alternate_disclaimer_treatment_enabled": {
+                "value": false
+            },
             "android_cashtags_compact_trade_button_enabled": {
                 "value": false
             },
@@ -391,6 +391,9 @@
             "android_composer_post_scheduling_leave_prompt_tray_enabled": {
                 "value": false
             },
+            "android_composer_post_scheduling_picker_live_time_enabled": {
+                "value": false
+            },
             "android_composer_quote_post_picker_enabled": {
                 "value": false
             },
@@ -407,6 +410,15 @@
                 "value": true
             },
             "android_composer_return_push_unanswered_allowance": {
+                "value": 0.0
+            },
+            "android_device_capabilities_flights_blocked_soc_list": {
+                "value": []
+            },
+            "android_device_capabilities_flights_min_memory_class": {
+                "value": "MID_RANGE"
+            },
+            "android_device_capabilities_flights_min_ram_gb": {
                 "value": 0.0
             },
             "android_device_capabilities_low_end_soc_list": {
@@ -462,6 +474,9 @@
             "android_grok_bot_sidebar_title": {
                 "value": "automate_work"
             },
+            "android_grok_replaces_view_count_enabled": {
+                "value": false
+            },
             "android_home_back_open_for_you_on_app_restart_enabled": {
                 "value": true
             },
@@ -495,14 +510,17 @@
             "android_home_widgets_enabled": {
                 "value": true
             },
+            "android_horizon_icon_bitmap_cache_enabled": {
+                "value": false
+            },
             "android_horizon_icon_vector_cache_enabled": {
                 "value": true
             },
             "android_immersive_media_player_playlist_enabled": {
-                "value": false
+                "value": true
             },
             "android_immersive_media_player_playlist_tag_enabled": {
-                "value": false
+                "value": true
             },
             "android_in_app_notification_push_reroute_enabled": {
                 "value": true
@@ -529,7 +547,7 @@
                 "value": true
             },
             "android_lite_account_session_uas_enabled": {
-                "value": false
+                "value": true
             },
             "android_live_video_cohosting_enabled": {
                 "value": false
@@ -539,6 +557,9 @@
             },
             "android_live_video_cohosting_on_air_check_interval": {
                 "value": 0.0
+            },
+            "android_live_video_cohosting_roster_on_air_refresh_interval": {
+                "value": 5.0
             },
             "android_live_video_cohosting_roster_refresh_interval": {
                 "value": 30.0
@@ -597,6 +618,9 @@
             "android_media_playback_dedicated_playback_thread_enabled": {
                 "value": true
             },
+            "android_media_playback_dedicated_playback_thread_immersive_enabled": {
+                "value": false
+            },
             "android_media_playback_disable_frame_rate_change_enabled": {
                 "value": false
             },
@@ -614,6 +638,9 @@
             },
             "android_media_playback_mute_button_while_buffering_enabled": {
                 "value": true
+            },
+            "android_media_playback_omx_fallback_release_decoder_without_surface_enabled": {
+                "value": false
             },
             "android_media_playback_playback_thread_failover_enabled": {
                 "value": true
@@ -669,10 +696,16 @@
             "android_media_playback_soft_rendition_cap_enabled": {
                 "value": false
             },
+            "android_media_playback_soft_rendition_cap_fallback_keeps_buffer_enabled": {
+                "value": false
+            },
             "android_media_playback_soft_rendition_cap_full_size_decoder_enabled": {
                 "value": false
             },
             "android_media_playback_soft_rendition_cap_omx_fallback_enabled": {
+                "value": false
+            },
+            "android_media_playback_soft_rendition_cap_player_replacement_enabled": {
                 "value": false
             },
             "android_media_playback_soft_rendition_cap_release_decoder_without_surface_enabled": {
@@ -806,9 +839,6 @@
             },
             "android_scribe_device_status_low_power_mode_enabled": {
                 "value": true
-            },
-            "android_scribe_immersive_source_tweet_linger_enabled": {
-                "value": false
             },
             "android_scribe_linger_fair_view_time_enabled": {
                 "value": true
@@ -967,6 +997,9 @@
                 "value": false
             },
             "android_video_clipping_live_replay_enabled": {
+                "value": false
+            },
+            "android_video_clipping_live_replay_layouts_enabled": {
                 "value": false
             },
             "android_video_reaction_attribution_enabled": {
@@ -1194,6 +1227,12 @@
             "android_x_lite_offline_hub_enabled": {
                 "value": false
             },
+            "android_x_lite_offline_hub_refresh_interval_hours": {
+                "value": 24.0
+            },
+            "android_x_lite_offline_hub_trimmed_refresh_enabled": {
+                "value": false
+            },
             "android_x_lite_offline_smart_downloads_enabled": {
                 "value": false
             },
@@ -1242,6 +1281,9 @@
             "android_xlite_photo_editor_blur_zoom_enabled": {
                 "value": true
             },
+            "android_xlite_photo_editor_crop_edited_preview_enabled": {
+                "value": false
+            },
             "android_xlite_photo_editor_low_memory_decode_enabled": {
                 "value": true
             },
@@ -1250,6 +1292,12 @@
             },
             "android_xlite_photo_editor_v2_enabled": {
                 "value": true
+            },
+            "android_xlite_shared_element_bounded_flight_layers_enabled": {
+                "value": false
+            },
+            "android_xlite_shared_element_lazy_tile_layers_enabled": {
+                "value": false
             },
             "android_xlite_shared_element_lean_flights_enabled": {
                 "value": false
@@ -1260,10 +1308,19 @@
             "android_xlite_shared_element_post_zoom_close_early_input_enabled": {
                 "value": false
             },
+            "android_xlite_shared_element_post_zoom_hw_layer_enabled": {
+                "value": false
+            },
             "android_xlite_shared_element_post_zoom_in_flight_enabled": {
                 "value": false
             },
             "android_xlite_shared_element_post_zoom_transitions_enabled": {
+                "value": false
+            },
+            "android_xlite_shared_element_skip_kept_screen_measure_enabled": {
+                "value": false
+            },
+            "android_xlite_shared_element_skip_root_lookahead_enabled": {
                 "value": false
             },
             "android_xlite_shared_element_transitions_early_input_enabled": {
@@ -1271,9 +1328,6 @@
             },
             "android_xlite_shared_element_transitions_enabled": {
                 "value": false
-            },
-            "android_xlite_shared_element_transitions_gallery_coil_tile_picture_enabled": {
-                "value": true
             },
             "android_xlite_shared_element_video_transitions_enabled": {
                 "value": false
@@ -1334,6 +1388,9 @@
             },
             "broadcast_live_chat_input_max_char_limit": {
                 "value": 200.0
+            },
+            "broadcast_live_chat_quick_emoji_draft_enabled": {
+                "value": false
             },
             "broadcast_live_chat_redesign_enabled": {
                 "value": true
@@ -1593,6 +1650,9 @@
             "complat_webview_direct_cold_load_enabled": {
                 "value": true
             },
+            "complat_webview_direct_paywall_prewarm_enabled": {
+                "value": false
+            },
             "complat_webview_load_recovery_enabled": {
                 "value": false
             },
@@ -1694,7 +1754,7 @@
                 "value": 30.0
             },
             "grok_android_credit_top_up_native_auto_top_up_enabled": {
-                "value": false
+                "value": true
             },
             "grok_android_credit_top_up_native_checkout_enabled": {
                 "value": true
@@ -1771,7 +1831,7 @@
                 "value": true
             },
             "grok_android_native_experience_assistant_enabled": {
-                "value": false
+                "value": true
             },
             "grok_android_native_experience_chat_history_enabled": {
                 "value": false
@@ -2081,6 +2141,12 @@
             "link_post_detail_sheet_google_signin_handoff_enabled": {
                 "value": true
             },
+            "live_broadcast_captions_notice_min_duration_sec": {
+                "value": 3.0
+            },
+            "live_broadcast_captions_notice_once_enabled": {
+                "value": false
+            },
             "live_clipping_crop_enabled": {
                 "value": false
             },
@@ -2133,9 +2199,6 @@
                 "value": true
             },
             "media_upload_composer_auto_open_video_editor_enabled": {
-                "value": true
-            },
-            "media_upload_edited_on_x_posting_enabled": {
                 "value": true
             },
             "media_upload_photo_editor_edited_on_x_label_enabled": {
@@ -2207,9 +2270,6 @@
             "min_android_xlite_version": {
                 "value": 0.0
             },
-            "newscamera_android_repost_sheet_react_with_video_enabled": {
-                "value": false
-            },
             "newscamera_tweet_background_video_editor_captions_enabled": {
                 "value": true
             },
@@ -2278,6 +2338,9 @@
             },
             "payments_international_wires_enabled": {
                 "value": true
+            },
+            "payments_onboarding_level0_enabled": {
+                "value": false
             },
             "payments_onboarding_uk_pubkey_step_enabled": {
                 "value": false
@@ -2582,7 +2645,7 @@
                 "value": true
             },
             "subscriptions_play_in_app_management_enabled": {
-                "value": false
+                "value": true
             },
             "subscriptions_play_in_app_messaging_enabled": {
                 "value": true
@@ -2676,9 +2739,6 @@
             },
             "subscriptions_video_download_placement": {
                 "value": "list"
-            },
-            "super_follow_android_enabled": {
-                "value": true
             },
             "thirdparty_boost_transparency_label_enabled": {
                 "value": false
@@ -2785,6 +2845,9 @@
             "video_stitch_music_save_enabled": {
                 "value": false
             },
+            "video_stitch_music_suggestions_enabled": {
+                "value": false
+            },
             "video_stitch_music_trending_tab_hidden": {
                 "value": false
             },
@@ -2820,6 +2883,9 @@
             },
             "x_android_conversation_latest_action_wins_enabled": {
                 "value": true
+            },
+            "x_android_conversation_leftover_cleanup_enabled": {
+                "value": false
             },
             "x_android_conversation_quick_reply_bar_enabled": {
                 "value": false
@@ -2900,25 +2966,55 @@
             "x_android_performance_ask_grok_anchor_read_on_press_enabled": {
                 "value": true
             },
+            "x_android_performance_async_surface_for_cards_and_gifs_enabled": {
+                "value": false
+            },
             "x_android_performance_avatar_without_tiny_placeholder_enabled": {
                 "value": true
             },
+            "x_android_performance_cached_glass_rim_and_overlay_enabled": {
+                "value": false
+            },
             "x_android_performance_cached_relative_time_enabled": {
+                "value": false
+            },
+            "x_android_performance_cct_bind_off_main_thread_enabled": {
                 "value": false
             },
             "x_android_performance_coil_background_decoder_enabled": {
                 "value": false
             },
+            "x_android_performance_composer_lean_open_enabled": {
+                "value": false
+            },
             "x_android_performance_defer_post_detail_reply_bar_low_end_enabled": {
+                "value": false
+            },
+            "x_android_performance_defer_transition_reply_bar_and_haze_enabled": {
+                "value": false
+            },
+            "x_android_performance_exoplayer_pool_start_on_first_use_enabled": {
                 "value": false
             },
             "x_android_performance_fast_post_transition_low_end_enabled": {
                 "value": false
             },
+            "x_android_performance_feed_haze_consolidated_downscale_enabled": {
+                "value": false
+            },
             "x_android_performance_frame_health_background_priority_enabled": {
                 "value": false
             },
+            "x_android_performance_home_gate_offscreen_animations_enabled": {
+                "value": false
+            },
             "x_android_performance_image_render_time_telemetry_enabled": {
+                "value": false
+            },
+            "x_android_performance_immersive_overlap_bottom_blur_enabled": {
+                "value": false
+            },
+            "x_android_performance_immersive_pager_lean_chrome_enabled": {
                 "value": false
             },
             "x_android_performance_inline_video_label_snap_out_enabled": {
@@ -2933,6 +3029,9 @@
             "x_android_performance_inline_video_surface_view_grids_enabled": {
                 "value": false
             },
+            "x_android_performance_inline_video_surface_view_no_main_thread_wait_enabled": {
+                "value": false
+            },
             "x_android_performance_inline_video_surface_view_prerolls_enabled": {
                 "value": false
             },
@@ -2945,13 +3044,64 @@
             "x_android_performance_lazy_post_options_enabled": {
                 "value": false
             },
+            "x_android_performance_lean_expanded_chrome_enabled": {
+                "value": false
+            },
+            "x_android_performance_lean_flying_picture_glass_enabled": {
+                "value": false
+            },
+            "x_android_performance_lean_gallery_flight_and_scrim_haze_enabled": {
+                "value": false
+            },
+            "x_android_performance_lean_home_header_and_pill_haze_enabled": {
+                "value": false
+            },
+            "x_android_performance_lean_idle_post_swipe_frame_enabled": {
+                "value": false
+            },
+            "x_android_performance_lean_inline_action_enabled": {
+                "value": false
+            },
+            "x_android_performance_lean_landing_eager_di_enabled": {
+                "value": false
+            },
+            "x_android_performance_lean_media_carousel_layout_enabled": {
+                "value": false
+            },
+            "x_android_performance_lean_media_open_and_glass_haze_enabled": {
+                "value": false
+            },
+            "x_android_performance_lean_player_picture_handoff_enabled": {
+                "value": false
+            },
+            "x_android_performance_lean_post_detail_transition_enabled": {
+                "value": false
+            },
+            "x_android_performance_lean_status_bar_haze_enabled": {
+                "value": false
+            },
+            "x_android_performance_lean_timeline_measure_and_font_prewarm_enabled": {
+                "value": false
+            },
+            "x_android_performance_lean_user_image_enabled": {
+                "value": false
+            },
+            "x_android_performance_lean_vector_icon_cache_enabled": {
+                "value": false
+            },
             "x_android_performance_lightweight_post_region_tracker_enabled": {
                 "value": false
             },
             "x_android_performance_lightweight_scroll_observers_enabled": {
                 "value": false
             },
-            "x_android_performance_pausable_prefetch_composition_enabled": {
+            "x_android_performance_linger_queued_drain_enabled": {
+                "value": false
+            },
+            "x_android_performance_low_end_scroll_frame_rate_cap_enabled": {
+                "value": false
+            },
+            "x_android_performance_low_end_soc_motion_gates_enabled": {
                 "value": false
             },
             "x_android_performance_post_action_bar_lean_idle_enabled": {
@@ -2969,6 +3119,12 @@
             "x_android_performance_post_text_shared_measurements_enabled": {
                 "value": true
             },
+            "x_android_performance_profile_cover_blur_optimized_enabled": {
+                "value": false
+            },
+            "x_android_performance_profile_scroll_fixes_enabled": {
+                "value": false
+            },
             "x_android_performance_progressive_image_loading_enabled": {
                 "value": false
             },
@@ -2978,7 +3134,16 @@
             "x_android_performance_reduce_video_composition_churn_enabled": {
                 "value": false
             },
+            "x_android_performance_search_scroll_fixes_enabled": {
+                "value": false
+            },
+            "x_android_performance_shared_frame_source_callback_enabled": {
+                "value": false
+            },
             "x_android_performance_skip_haze_source_when_blur_off_enabled": {
+                "value": false
+            },
+            "x_android_performance_skip_immersive_haze_source_when_blur_off_enabled": {
                 "value": false
             },
             "x_android_performance_skip_unsupported_lookahead_enabled": {
@@ -2990,7 +3155,13 @@
             "x_android_performance_streaming_oauth_signing_enabled": {
                 "value": false
             },
+            "x_android_performance_urt_lean_item_reuse_and_callbacks_enabled": {
+                "value": false
+            },
             "x_android_performance_webview_work_at_rest_enabled": {
+                "value": false
+            },
+            "x_android_performance_zero_alloc_percent_encode_enabled": {
                 "value": false
             },
             "x_android_profile_timeline_autoplay_scroll_suppression_enabled": {
@@ -3019,6 +3190,9 @@
             },
             "x_android_startup_crash_scribers_deferred_enabled": {
                 "value": true
+            },
+            "x_android_startup_crash_scribers_flag_direct_read_enabled": {
+                "value": false
             },
             "x_android_startup_database_corruption_fail_fast_enabled": {
                 "value": false
@@ -3083,6 +3257,9 @@
             "x_android_startup_inline_action_counter_slide_deferred_enabled": {
                 "value": false
             },
+            "x_android_startup_local_config_streaming_parser_enabled": {
+                "value": false
+            },
             "x_android_startup_local_fs_config_off_main_enabled": {
                 "value": false
             },
@@ -3122,6 +3299,9 @@
             "x_android_startup_screenshot_callback_registered_off_main_enabled": {
                 "value": false
             },
+            "x_android_startup_split_compat_attach_direct_check_enabled": {
+                "value": false
+            },
             "x_android_startup_split_compat_install_deferred_enabled": {
                 "value": false
             },
@@ -3141,9 +3321,6 @@
                 "value": false
             },
             "x_android_startup_workmanager_user_unlock_wait_enabled": {
-                "value": false
-            },
-            "x_android_timeline_autoplay_scrolling_flag_on_low_end_soc_enabled": {
                 "value": false
             },
             "x_android_timeline_bottom_paging_recheck_after_page_enabled": {
@@ -3279,7 +3456,7 @@
                 "value": true
             },
             "x_lite_infra_haze_adaptive_performance_enabled": {
-                "value": false
+                "value": true
             },
             "x_lite_infra_haze_blur_enabled": {
                 "value": true
@@ -3353,6 +3530,9 @@
             "x_lite_notifications_channel_limit_guard_enabled": {
                 "value": false
             },
+            "x_lite_notifications_channel_logout_guard_enabled": {
+                "value": false
+            },
             "x_lite_notifications_channel_settings_deeplink_enabled": {
                 "value": false
             },
@@ -3413,9 +3593,6 @@
             "x_lite_notifications_post_send_permission_prompt_enabled": {
                 "value": false
             },
-            "x_lite_notifications_push_big_picture_failure_scribe_enabled": {
-                "value": true
-            },
             "x_lite_notifications_push_bootstrap_after_first_post_enabled": {
                 "value": false
             },
@@ -3453,6 +3630,9 @@
                 "value": false
             },
             "x_lite_notifications_push_fallback_id_enabled": {
+                "value": false
+            },
+            "x_lite_notifications_push_fcm_android_config_v2_enabled": {
                 "value": false
             },
             "x_lite_notifications_push_fcm_delivery_export_enabled": {
@@ -3566,6 +3746,12 @@
             "x_lite_notifications_push_sender_avatar_layout_enabled": {
                 "value": false
             },
+            "x_lite_notifications_push_sender_conversation_collapse_newest_enabled": {
+                "value": false
+            },
+            "x_lite_notifications_push_sender_conversation_enabled": {
+                "value": false
+            },
             "x_lite_notifications_push_silent_without_permission_enabled": {
                 "value": false
             },
@@ -3602,9 +3788,6 @@
             "x_lite_profile_all_posts_tab_enabled": {
                 "value": false
             },
-            "x_lite_profile_birthday_delight_enabled": {
-                "value": true
-            },
             "x_lite_profile_combined_posts_highlights_enabled": {
                 "value": false
             },
@@ -3621,6 +3804,9 @@
                 "value": false
             },
             "x_lite_profile_mini_profile_enabled": {
+                "value": false
+            },
+            "x_lite_profile_mini_profile_low_end_morph_enabled": {
                 "value": false
             },
             "x_lite_profile_primary_action_buttons_enabled": {
@@ -3686,9 +3872,6 @@
             "x_lite_spaces_enabled": {
                 "value": true
             },
-            "x_lite_spaces_ended_space_participants_enabled": {
-                "value": true
-            },
             "x_lite_spaces_full_listener_list_enabled": {
                 "value": true
             },
@@ -3714,6 +3897,7 @@
                 "value": [
                     "mlb",
                     "nba",
+                    "ncaafb",
                     "nfl",
                     "nhl"
                 ]
@@ -3839,19 +4023,7 @@
             "x_sports_ncaafb_gameday_enabled": {
                 "value": true
             },
-            "x_sports_ncaafb_live_score_bubble_enabled": {
-                "value": true
-            },
-            "x_sports_nfl_game_chat_team_pick_enabled": {
-                "value": true
-            },
-            "x_sports_nfl_game_last_play_actions_enabled": {
-                "value": true
-            },
             "x_sports_nfl_hub_media_tab_enabled": {
-                "value": true
-            },
-            "x_sports_nfl_live_score_bubble_enabled": {
                 "value": true
             },
             "x_sports_nhl_game_odds_card_enabled": {
@@ -3864,9 +4036,6 @@
                 "value": 1.0
             },
             "x_sports_nhl_gameday_enabled": {
-                "value": true
-            },
-            "x_sports_nhl_live_score_bubble_enabled": {
                 "value": true
             },
             "x_sports_post_context_enabled": {
@@ -3889,6 +4058,9 @@
             },
             "xai_profile_redirect_spacexsi_enabled": {
                 "value": true
+            },
+            "xcall_android_guard_renderer_init_enabled": {
+                "value": false
             },
             "xcall_android_landscape_enabled": {
                 "value": true
@@ -3924,7 +4096,7 @@
                 "value": true
             },
             "xcall_connection_quality_indicator_v2_enabled": {
-                "value": false
+                "value": true
             },
             "xcall_control_channel_enabled": {
                 "value": true
@@ -4086,7 +4258,7 @@
                 "value": false
             },
             "xchat_grok_bots_native_x_connector": {
-                "value": false
+                "value": true
             },
             "xchat_grok_bots_requires_account_link": {
                 "value": false
@@ -4095,6 +4267,9 @@
                 "value": 50.0
             },
             "xchat_grok_bots_voice_call": {
+                "value": true
+            },
+            "xchat_group_reaction_targeted_notify_enabled": {
                 "value": false
             },
             "xchat_group_seen_counts_enabled": {
@@ -4271,6 +4446,9 @@
             "xchat_share_sheet_link_partner_percent": {
                 "value": 0.0
             },
+            "xchat_share_sheet_prior_share_weight": {
+                "value": 0.0
+            },
             "xchat_signature_required_after_seq_num_str": {
                 "value": "9223372036854775806"
             },
@@ -4295,6 +4473,12 @@
             "xchat_voice_messages_transcription_enabled": {
                 "value": false
             },
+            "xchat_watermark_wipe_id_enabled": {
+                "value": false
+            },
+            "xchat_xds_conversation_details_enabled": {
+                "value": false
+            },
             "xlite_articles_audio_enabled": {
                 "value": false
             },
@@ -4316,14 +4500,29 @@
             "xlite_immersive_author_menu_enabled": {
                 "value": false
             },
+            "xlite_immersive_back_to_pip_enabled": {
+                "value": false
+            },
             "xlite_immersive_initial_query_count": {
                 "value": 5.0
+            },
+            "xlite_immersive_pip_easier_drop_enabled": {
+                "value": false
             },
             "xlite_immersive_promoted_cta_height_dp": {
                 "value": 44.0
             },
             "xlite_immersive_replies_sheet_band_fits_empty_page_enabled": {
                 "value": false
+            },
+            "xlite_immersive_replies_sheet_cache_ttl_seconds": {
+                "value": 60.0
+            },
+            "xlite_immersive_replies_sheet_fast_load_enabled": {
+                "value": false
+            },
+            "xlite_immersive_replies_sheet_half_expanded_reply_dwell_enabled": {
+                "value": true
             },
             "xlite_immersive_replies_sheet_standard_transition_enabled": {
                 "value": true
@@ -4402,9 +4601,6 @@
             },
             "xlite_scribe_safety_net_flush_interval_seconds": {
                 "value": 900.0
-            },
-            "xlite_scribe_stop_upload_on_404_only_if_suspended_enabled": {
-                "value": false
             },
             "xlite_scribe_stop_upload_on_failed_clear_enabled": {
                 "value": false
@@ -4490,6 +4686,7 @@
         "rust_home_mixer_video_carousel_popular_video_20399",
         "android_transsion_badging_experiment_15156",
         "android_media_playback_stats_handover_20265",
+        "android_home_gate_offscreen_animations_20810",
         "android_signup_reminders_visitor_20502",
         "android_conversation_timeline_cache_20578",
         "android_performance_post_author_line_shared_measure_20479",
@@ -4504,21 +4701,21 @@
         "customer_retention_overall_holdback_2021_11652",
         "android_onboarding_notification_ask_20530",
         "ios_made_on_x_label_holdback_19863",
-        "android_soft_rendition_cap_19901",
         "x_lite_image_placeholders_19134",
+        "android_lean_flying_picture_glass_20777",
         "gabe_web_ad_common_sense_psych_lol_20030",
         "android_startup_drawer_sheet_after_first_post_20378",
         "android_shared_element_transitions_19899",
-        "android_scribe_stop_upload_on_404_only_if_suspended_20617",
+        "android_lean_media_open_and_glass_haze_20788",
+        "android_feed_haze_consolidated_downscale_20800",
         "notifications_incremental_holdback_2022h2_13461",
         "android_video_editor_stitching_20224",
         "ios_true_aspect_ratio_photos_on_timelines_18327",
         "immersive_landscape_only_feed_19985",
         "xchat_share_sheet_link_partners_20714",
         "xlite_always_start_app_at_for_you_premium_exempt_19276",
-        "android_push_silent_without_permission_20649",
+        "android_lean_media_carousel_layout_20785",
         "android_profile_mini_profile_20151",
-        "android_immersive_source_tweet_linger_20572",
         "android_composer_undo_redo_20141",
         "paywall_on_web_app_open_backend_holdback_18421",
         "android_stop_time_scribes_after_end_20728",
@@ -4536,6 +4733,7 @@
         "android_immersive_surface_no_main_thread_wait_20698",
         "ranked_following_extend_duration_17883",
         "android_push_sender_avatar_layout_20697",
+        "android_lean_home_header_and_pill_haze_20811",
         "android_mlb_game_every_entry_returns_to_hub_19780",
         "mr_global_user_retention_holdback_10725",
         "android_performance_ask_grok_button_position_on_press_20474",
@@ -4546,6 +4744,7 @@
         "x_android_timeline_progressive_jpeg_20690",
         "promoted_dwell_heartbeat_20400",
         "android_performance_post_text_shared_show_more_20480",
+        "android_exoplayer_pool_start_on_first_use_20809",
         "subscriptions_android_video_download_placement_19010",
         "android_performance_avatar_without_tiny_placeholder_20482",
         "android_startup_text_warm_up_20468",
@@ -4561,6 +4760,7 @@
         "android_startup_for_you_network_page_before_save_20476",
         "verified_to_premium_rebrand_usa_19345",
         "android_composer_gallery_picker_media_rail_19703",
+        "android_urt_lean_item_reuse_and_callbacks_20813",
         "android_startup_post_switch_reads_once_20470",
         "android_push_reply_conversations_20277",
         "android_notification_prompt_restore_defaults_20135",
@@ -4571,13 +4771,13 @@
         "android_push_picture_retry_wait_20506",
         "rust_home_mixer_video_carousel_launch_20731",
         "android_push_smart_replace_20271",
-        "profile_page_upsells_swapper_android_18566",
         "rust_home_mixer_video_carousel_19637",
         "android_navigation_drawer_underlay_20295",
         "new_key_transfer_protocol_20388",
         "android_disable_spine_clicks_for_disabled_replies_18119",
         "android_ssp_ads_gsig_wait_timeout_ms_20716",
         "x_lite_haze_performance_config_19475",
+        "android_profile_cover_blur_optimized_20782",
         "android_launcher_badge_quiet_20520",
         "android_mute_button_htl_19307",
         "subscriptions_android_cancel_churn_offer_18625",
@@ -4596,14 +4796,13 @@
         "android_notification_permission_immersive_page_20315",
         "android_push_see_less_action_20274",
         "android_startup_web_view_async_startup_20364",
-        "x_lite_ssp_ads_19012",
-        "android_ads_website_click_default_browser_20485",
         "android_startup_local_fs_config_off_main_20373",
         "android_startup_device_capabilities_warm_up_20465",
         "ad_formats_android_display_session_7316",
         "ads_client_min_spacing_0_19452",
         "android_scroll_spike_fixes_20662",
         "android_push_picture_backfill_20507",
+        "android_cached_glass_rim_and_overlay_20789",
         "android_perf_fixes_20420",
         "android_nba_game_every_entry_returns_to_hub_19782",
         "android_immersive_promoted_cta_tall_holdback_20687",
@@ -4611,25 +4810,27 @@
         "home_timeline_navigation_disable_autoload_bottom_after_manual_jtt_20013",
         "ios_free_long_posts_19740",
         "android_photo_editor_v2_20225",
+        "android_lean_timeline_measure_and_font_prewarm_20801",
         "android_push_holdback_20651",
         "android_broadcast_notification_bell_20722",
         "android_startup_inline_action_counter_slide_deferred_20379",
         "spaces_topic_tab_14162",
         "android_startup_screenshot_callback_in_background_20467",
         "android_scroll_to_top_clear_cache_16550",
+        "android_lean_player_picture_handoff_20787",
         "android_startup_for_you_first_page_ahead_of_frame_20475",
         "android_ads_custom_tabs_destination_preconnect_20487",
         "android_card_predictive_back_holdback_20556",
-        "android_haze_blur_and_soc_eligibility_20484",
         "android_database_corruption_fail_fast_20695",
-        "android_ad_spacing_simple_rules_20599",
         "android_media_editor_autoopen_holdback_20046",
         "android_scribe_frequent_collect_and_upload_linger_17854",
         "android_push_clear_seen_20275",
         "android_startup_post_upload_progress_deferred_20472",
+        "x_android_onboarding_state_preservation_20786",
         "android_performance_holdback_20666",
         "android_xiaomi_launcher_badge_count_20704",
         "android_stateful_follow_button_19593",
+        "android_conversation_quick_reply_bar_20759",
         "android_nfl_game_every_entry_returns_to_hub_19752",
         "android_startup_post_save_inserts_or_updates_20374",
         "android_vivo_badging_experiment_8942",
@@ -4640,6 +4841,7 @@
         "android_video_session_at_playthrough_end_20720",
         "android_xchat_liquid_glass_header_19913",
         "android_push_report_permission_20449",
+        "android_immersive_swipe_lighter_frames_20738",
         "subscriptions_android_home_nav_offer_19038",
         "android_startup_in_app_update_after_idle_20466",
         "sports_post_context_spacing_20252",
@@ -4647,6 +4849,7 @@
         "android_notification_permission_banner_refresh_20312",
         "android_broadcast_vertical_chrome_20505",
         "ios_video_editor_redesign_19471",
+        "android_async_surface_cards_and_gifs_20808",
         "customer_retention_notifs_2021_holdback_11678",
         "subscriptions_android_long_post_upsell_18815",
         "android_search_smart_pills_19552",
@@ -4657,7 +4860,11 @@
         "android_video_resume_position_19710",
         "android_startup_requests_deferred_20478",
         "android_broadcast_fixes_20692",
-        "x_lite_timeline_autoplay_scrolling_flag_on_low_end_soc_19950"
+        "android_profile_scroll_fixes_20768"
     ],
-    "supports_accessibility": []
+    "supports_accessibility": [],
+    "versions": {
+        "feature_switches": "31af47667f45e6227fff4dfc94224fa6fea8cf05",
+        "experiments": "31af47667f45e6227fff4dfc94224fa6fea8cf05"
+    }
 }
