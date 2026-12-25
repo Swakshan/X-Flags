@@ -1,6 +1,6 @@
 {
     "default": {
-        "feature_set_token": "4e42641db6a0c62e0c1c22d6f31068e689259f44",
+        "feature_set_token": "7a18966ad2a503e2994b33bbb83d06e08b72b820",
         "config": {
             "account_country_setting_countries_whitelist": {
                 "value": [
@@ -245,7 +245,7 @@
                 ]
             },
             "account_live_verification_check_camera_preflight_enabled": {
-                "value": false
+                "value": true
             },
             "account_live_verification_check_palm_scan_timeout_seconds": {
                 "value": 30.0
@@ -1032,7 +1032,7 @@
                 "value": 3900000.0
             },
             "android_webview_data_dir_lock_fallback_enabled": {
-                "value": false
+                "value": true
             },
             "android_webview_eager_preload_enabled": {
                 "value": true
@@ -3075,7 +3075,7 @@
                 "value": true
             },
             "x_android_navigation_pages_selected_index_guard_enabled": {
-                "value": false
+                "value": true
             },
             "x_android_navigation_quick_logout_enabled": {
                 "value": false
@@ -3090,7 +3090,7 @@
                 "value": true
             },
             "x_android_performance_async_surface_for_cards_and_gifs_enabled": {
-                "value": false
+                "value": true
             },
             "x_android_performance_avatar_without_tiny_placeholder_enabled": {
                 "value": true
@@ -3288,7 +3288,7 @@
                 "value": false
             },
             "x_android_performance_lean_media_carousel_layout_enabled": {
-                "value": false
+                "value": true
             },
             "x_android_performance_lean_media_open_and_glass_haze_enabled": {
                 "value": false
@@ -3381,7 +3381,7 @@
                 "value": false
             },
             "x_android_performance_progressive_image_loading_enabled": {
-                "value": false
+                "value": true
             },
             "x_android_performance_progressive_image_loading_stall_timeout_ms": {
                 "value": 100.0
@@ -3468,7 +3468,7 @@
                 "value": false
             },
             "x_android_startup_current_account_broadcast_guard_enabled": {
-                "value": false
+                "value": true
             },
             "x_android_startup_database_corruption_fail_fast_enabled": {
                 "value": false
@@ -3669,7 +3669,7 @@
                 "value": false
             },
             "x_android_startup_workmanager_user_unlock_wait_enabled": {
-                "value": false
+                "value": true
             },
             "x_android_timeline_bottom_paging_recheck_after_page_enabled": {
                 "value": false
@@ -3825,10 +3825,10 @@
                 "value": false
             },
             "x_lite_infra_image_timeline_prefetch_enabled": {
-                "value": false
+                "value": true
             },
             "x_lite_infra_image_timeline_prefetch_limit": {
-                "value": -1.0
+                "value": 10.0
             },
             "x_lite_infra_image_timeline_prefetch_post_limit": {
                 "value": 10.0
@@ -3864,7 +3864,7 @@
                 "value": 0.0
             },
             "x_lite_infra_unusable_proxy_network_error_enabled": {
-                "value": false
+                "value": true
             },
             "x_lite_live_avatar_ring_enabled": {
                 "value": false
@@ -4434,7 +4434,7 @@
                 "value": true
             },
             "xcall_android_guard_renderer_init_enabled": {
-                "value": false
+                "value": true
             },
             "xcall_android_host_moderation_enabled": {
                 "value": true
@@ -4944,7 +4944,7 @@
                 "value": false
             },
             "xlite_immersive_replies_sheet_band_fits_empty_page_enabled": {
-                "value": false
+                "value": true
             },
             "xlite_immersive_replies_sheet_cache_ttl_seconds": {
                 "value": 60.0
@@ -5120,7 +5120,6 @@
         "xchat_share_sheet_link_partners_20714",
         "xlite_always_start_app_at_for_you_premium_exempt_19276",
         "android_defer_transition_reply_bar_and_haze_20846",
-        "android_lean_media_carousel_layout_20785",
         "android_home_status_bar_scroll_edge_blur_20877",
         "android_profile_mini_profile_20151",
         "android_composer_undo_redo_20141",
@@ -5148,7 +5147,6 @@
         "rust_home_mixer_video_carousel_dynamic_fatigue_20669",
         "android_startup_firebase_background_init_20404",
         "android_lean_immersive_bottom_blur_20833",
-        "x_android_timeline_progressive_jpeg_20690",
         "android_immersive_pager_lean_chrome_20852",
         "promoted_dwell_heartbeat_20400",
         "android_lean_video_overlay_alpha_20856",
@@ -5185,6 +5183,7 @@
         "rust_home_mixer_video_carousel_launch_20731",
         "android_push_smart_replace_20271",
         "rust_home_mixer_video_carousel_19637",
+        "android_lean_process_start_21005",
         "android_lean_alpha_save_layers_20865",
         "android_navigation_drawer_underlay_20295",
         "android_lean_immersive_chrome_layout_20832",
@@ -5201,6 +5200,7 @@
         "android_search_typeahead_debounce_20737",
         "ios_1080p_for_all_19488",
         "android_offline_hub_19711",
+        "ncii_intimate_media_attestation_us_21021",
         "android_prevent_sleep_reading_20418",
         "immersive_vertical_bar_weights_ios_20626",
         "android_video_buffering_indicator_19760",
@@ -5224,7 +5224,6 @@
         "android_coil_low_ram_cache_cap_20967",
         "android_lean_landing_eager_di_20855",
         "android_lean_vector_icon_cache_20854",
-        "x_android_onboarding_sms_retriever_20691",
         "android_perf_fixes_20420",
         "android_lean_explore_and_rich_tabs_20822",
         "android_nba_game_every_entry_returns_to_hub_19782",
@@ -5274,7 +5273,6 @@
         "ios_video_editor_redesign_19471",
         "android_timeline_post_events_list_position_20760",
         "android_immersive_promoted_video_loop_20888",
-        "android_async_surface_cards_and_gifs_20808",
         "customer_retention_notifs_2021_holdback_11678",
         "subscriptions_android_long_post_upsell_18815",
         "android_search_smart_pills_19552",
